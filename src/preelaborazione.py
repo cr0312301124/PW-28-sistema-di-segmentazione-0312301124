@@ -9,11 +9,16 @@ def prelab():
     df = pd.read_csv(clienticsv)
 
     #Analisi del CSV generato da "generatore_dati.py"
+    print("---Analisi generale dataset")
     print("numero righe e colonne", df.shape) #dimensioni del csv
     df.info() #Tipi di dati + eventuali valori mancanti
+    print(df.describe())
+
+    print("---Controllo qualità dati")
     print("ID duplicati:", df["id"].duplicated().sum()) #ricerca duplicati
     print("Righe duplicate:", df.duplicated().sum())
-    print(df.describe()) #
+
+    print("---Distribuzione Clienti")
     print(df["servizio_preferito"].value_counts()) #servizio più usato
     print(df["zona"].value_counts()) #statistiche zone
 
