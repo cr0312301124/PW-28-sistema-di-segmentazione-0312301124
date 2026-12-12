@@ -18,7 +18,7 @@ while True:
     df = pd.read_csv(clienticsv)
 
     #pulizia di base
-    df["data_iscrizione"] = pd.to_datetime(df["data_iscrizione"]) #conversione delle date da stringhe a date riconosciute da pandas
+    df["data_iscrizione"] = pd.to_datetime(df["data_iscrizione"], errors="coerce") #conversione delle date da stringhe a date riconosciute da pandas
 
     #Controllo incongruenze approfondito
     info_clienti = [
@@ -84,7 +84,6 @@ while True:
         ])
         print(report.to_string(index=False))
         print("\nTotale clienti con incongruenze:", len(report))
-        report.to_csv("report_incongruenze.csv", index=False)
         sys.exit("Programma terminato per incongruenze")
 
     else:

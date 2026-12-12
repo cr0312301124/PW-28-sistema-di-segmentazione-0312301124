@@ -91,7 +91,6 @@ def prelab():
         ])
         print(report.to_string(index=False))
         print("\nTotale clienti con incongruenze:", len(report))
-        report.to_csv("report_incongruenze.csv", index=False)
     else:
         print("Nessuna incongruenza rilevata")
 

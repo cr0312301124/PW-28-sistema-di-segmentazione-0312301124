@@ -8,4 +8,6 @@
  
  - Approfondire la motivazione della scelta del numero di cluster, considerando che, nei risultati riportati a pagina 11, la differenza tra i valori di Silhouette Score ottenuti con k = 3 e k = 4 risulta contenuta. 
  
- - Revisionare attentamente il testo, correggendo le imprecisioni terminologiche e concettuali. In particolare, si segnalano i riferimenti agli studenti anziché ai clienti alle pagine 3 e 5, l'incongruenza relativa alla presenza della variabile «profilo simulato» nel CSV alle pagine 8 e 10 e l'inversione degli assi nella descrizione del grafico a dispersione a pagina 13. Si invita lo studente a recepire le indicazioni fornite e ad aggiornare coerentemente il materiale disponibile nel repository GitHub.
+ - Revisionare attentamente il testo, correggendo le imprecisioni terminologiche e concettuali. In particolare, si segnalano i riferimenti agli studenti anziché ai clienti alle pagine 3 e 5, l'incongruenza relativa alla presenza della variabile «profilo simulato» nel CSV alle pagine 8 e 10 e l'inversione degli assi nella descrizione del grafico a dispersione a pagina 13. 
+ 
+ Si invita lo studente a recepire le indicazioni fornite e ad aggiornare coerentemente il materiale disponibile nel repository GitHub.

@@ -1,601 +1,601 @@
 id,data_iscrizione,zona,servizio_preferito,profilo simulato,richieste_ultimi_90_giorni,richieste_totali,importo_medio_eur,importo_totale_eur,giorni_dall_ultima_richiesta,giorni_dall_iscrizione
-C0001,2026-03-08,Estero,Formazione,Inattivi,1,8,30.04,240.3,35,253
-C0002,2026-06-14,Nord-Est,Consulenza,Occasionali,6,16,57.94,927.06,8,155
-C0003,2026-10-31,Estero,Consegne,Recenti,2,2,23.49,46.98,0,16
-C0004,2026-01-04,Nord-Est,Formazione,Occasionali,7,17,25.35,430.9,22,316
-C0005,2026-02-17,Nord-Ovest,Formazione,Inattivi,0,20,34.62,692.32,126,272
-C0006,2026-10-09,Isole,Formazione,Recenti,6,6,16.05,96.28,11,38
-C0007,2026-01-11,Centro,Consegne,Inattivi,1,10,22.06,220.63,2,309
-C0008,2026-03-14,Centro,Assistenza,Inattivi,0,11,28.29,311.24,116,247
-C0009,2026-03-16,Isole,Formazione,Occasionali,6,14,21.61,302.53,15,245
-C0010,2026-10-10,Sud,Assistenza,Recenti,2,2,26.23,52.46,1,37
-C0011,2026-11-13,Nord-Ovest,Assistenza,Recenti,2,2,40.94,81.88,2,3
-C0012,2026-10-13,Centro,Consulenza,Recenti,5,5,16.21,81.04,0,34
-C0013,2026-04-17,Nord-Est,Consulenza,Molto attivi,24,73,57.25,4179.23,1,213
-C0014,2026-04-15,Estero,Formazione,Occasionali,6,24,26.55,637.14,19,215
-C0015,2026-03-07,Isole,Consegne,Inattivi,0,5,35.61,178.05,121,254
-C0016,2026-05-04,Isole,Abbonamenti,Molto attivi,46,70,46.06,3224.3,5,196
-C0017,2026-05-04,Sud,Consulenza,Occasionali,7,26,40.94,1064.55,31,196
-C0018,2026-04-18,Nord-Ovest,Consegne,Inattivi,0,4,48.92,195.7,120,212
-C0019,2026-05-26,Nord-Est,Abbonamenti,Molto attivi,42,75,57.97,4347.95,2,174
-C0020,2026-03-02,Nord-Est,Consegne,Occasionali,6,30,44.07,1322.03,12,259
-C0021,2026-01-25,Sud,Consegne,Inattivi,0,9,26.78,241.06,112,295
-C0022,2026-03-26,Sud,Consegne,Occasionali,6,17,29.98,509.66,34,235
-C0023,2026-06-13,Estero,Formazione,Occasionali,13,40,41.4,1656.05,26,156
-C0024,2026-02-22,Isole,Formazione,Inattivi,1,18,26.16,470.95,36,267
-C0025,2026-03-23,Centro,Consulenza,Occasionali,13,26,42.34,1100.85,32,238
-C0026,2026-10-21,Sud,Formazione,Recenti,3,3,25.2,75.59,2,26
-C0027,2026-10-21,Sud,Consegne,Recenti,1,1,49.97,49.97,6,26
-C0028,2026-10-16,Nord-Est,Formazione,Recenti,4,4,38.06,152.25,11,31
-C0029,2026-03-13,Nord-Ovest,Abbonamenti,Occasionali,4,9,26.41,237.68,5,248
-C0030,2026-02-20,Estero,Abbonamenti,Inattivi,1,17,34.58,587.88,9,269
-C0031,2026-01-08,Centro,Consulenza,Molto attivi,29,62,78.81,4886.45,3,312
-C0032,2026-10-16,Nord-Ovest,Assistenza,Recenti,3,3,24.87,74.6,6,31
-C0033,2026-04-03,Sud,Assistenza,Molto attivi,23,57,76.0,4332.01,3,227
-C0034,2026-10-30,Centro,Consegne,Recenti,1,1,31.57,31.57,0,17
-C0035,2026-06-18,Nord-Est,Formazione,Molto attivi,23,71,61.9,4394.64,0,151
-C0036,2026-02-20,Isole,Formazione,Molto attivi,33,76,45.44,3453.65,5,269
-C0037,2026-10-26,Nord-Ovest,Consulenza,Recenti,6,6,28.62,171.75,6,21
-C0038,2026-08-02,Nord-Est,Formazione,Occasionali,8,31,53.71,1665.09,20,106
-C0039,2026-06-07,Estero,Consulenza,Occasionali,5,29,49.54,1436.72,5,162
-C0040,2026-01-28,Isole,Consegne,Molto attivi,31,84,77.53,6512.59,0,292
-C0041,2026-05-16,Nord-Ovest,Abbonamenti,Occasionali,4,29,34.28,994.0,13,184
-C0042,2026-01-03,Nord-Ovest,Consulenza,Occasionali,4,22,56.88,1251.43,27,317
-C0043,2026-05-13,Estero,Consulenza,Occasionali,13,27,55.65,1502.56,27,187
-C0044,2026-02-22,Nord-Est,Formazione,Inattivi,0,3,36.91,110.72,124,267
-C0045,2026-04-05,Nord-Ovest,Consegne,Occasionali,11,23,59.53,1369.24,25,225
-C0046,2026-03-08,Sud,Assistenza,Occasionali,7,13,33.61,436.89,8,253
-C0047,2026-10-12,Nord-Est,Formazione,Recenti,5,5,49.27,246.33,3,35
-C0048,2026-01-19,Estero,Assistenza,Molto attivi,40,80,69.57,5565.57,5,301
-C0049,2026-03-24,Centro,Consulenza,Inattivi,0,4,30.1,120.38,104,237
-C0050,2026-10-11,Nord-Ovest,Assistenza,Recenti,6,6,44.31,265.86,4,36
-C0051,2026-01-05,Sud,Consulenza,Inattivi,0,13,47.59,618.71,108,315
-C0052,2026-05-06,Nord-Est,Formazione,Molto attivi,30,57,87.57,4991.49,3,194
-C0053,2026-07-20,Nord-Est,Consulenza,Occasionali,9,20,27.53,550.62,12,119
-C0054,2026-10-24,Nord-Ovest,Consegne,Recenti,3,3,47.13,141.4,3,23
-C0055,2026-01-03,Centro,Consulenza,Molto attivi,22,51,85.54,4362.63,0,317
-C0056,2026-01-16,Estero,Consulenza,Molto attivi,29,72,89.81,6466.3,0,304
-C0057,2026-01-06,Nord-Ovest,Formazione,Occasionali,11,20,56.5,1130.05,8,314
-C0058,2026-03-02,Centro,Formazione,Inattivi,1,19,19.55,371.54,83,259
-C0059,2026-05-10,Nord-Est,Consegne,Inattivi,0,14,48.64,680.92,117,190
-C0060,2026-04-25,Isole,Consulenza,Occasionali,4,12,22.44,269.32,23,205
-C0061,2026-03-28,Sud,Abbonamenti,Molto attivi,43,81,57.63,4668.03,4,233
-C0062,2026-02-07,Estero,Consegne,Inattivi,1,22,27.58,606.71,29,282
-C0063,2026-06-01,Centro,Consegne,Molto attivi,41,63,83.15,5238.75,0,168
-C0064,2026-02-13,Isole,Formazione,Occasionali,8,16,55.26,884.12,16,276
-C0065,2026-02-26,Nord-Ovest,Consulenza,Inattivi,1,4,23.41,93.65,23,263
-C0066,2026-01-08,Centro,Consulenza,Inattivi,1,24,22.41,537.96,85,312
-C0067,2026-01-04,Centro,Abbonamenti,Occasionali,11,26,34.23,889.92,27,316
-C0068,2026-10-11,Estero,Assistenza,Recenti,5,5,38.74,193.69,10,36
-C0069,2026-06-11,Centro,Assistenza,Molto attivi,24,53,52.29,2771.48,3,158
-C0070,2026-10-17,Estero,Assistenza,Recenti,6,6,39.4,236.39,5,30
-C0071,2026-01-25,Sud,Consulenza,Occasionali,12,30,40.35,1210.47,13,295
-C0072,2026-01-23,Estero,Consegne,Inattivi,1,13,21.81,283.58,72,297
-C0073,2026-02-01,Nord-Ovest,Abbonamenti,Occasionali,5,31,34.7,1075.69,8,288
-C0074,2026-10-21,Nord-Est,Consegne,Recenti,5,5,31.64,158.2,5,26
-C0075,2026-03-17,Estero,Assistenza,Occasionali,12,17,40.98,696.6,15,244
-C0076,2026-08-03,Centro,Abbonamenti,Occasionali,5,27,25.0,675.03,12,105
-C0077,2026-11-09,Centro,Formazione,Recenti,5,5,16.95,84.74,4,7
-C0078,2026-04-06,Nord-Est,Consulenza,Inattivi,0,10,26.7,266.97,127,224
-C0079,2026-02-05,Nord-Ovest,Abbonamenti,Occasionali,5,12,48.1,577.19,22,284
-C0080,2026-04-01,Estero,Formazione,Inattivi,1,9,50.07,450.61,41,229
-C0081,2026-05-08,Isole,Formazione,Occasionali,10,34,21.41,727.9,22,192
-C0082,2026-11-08,Nord-Est,Consegne,Recenti,2,2,39.48,78.97,5,8
-C0083,2026-03-24,Nord-Est,Formazione,Occasionali,12,17,50.57,859.77,12,237
-C0084,2026-04-25,Estero,Consegne,Molto attivi,30,72,81.54,5870.8,5,205
-C0085,2026-04-15,Nord-Ovest,Consegne,Inattivi,1,13,45.2,587.64,42,215
-C0086,2026-02-12,Estero,Formazione,Inattivi,0,17,33.34,566.7,123,277
-C0087,2026-07-21,Sud,Consegne,Occasionali,13,30,34.03,1021.02,19,118
-C0088,2026-03-31,Isole,Abbonamenti,Molto attivi,39,81,74.21,6010.89,1,230
-C0089,2026-10-17,Sud,Formazione,Recenti,1,1,22.51,22.51,2,30
-C0090,2026-03-22,Estero,Formazione,Occasionali,4,29,55.03,1595.92,20,239
-C0091,2026-04-05,Sud,Formazione,Occasionali,8,27,31.34,846.2,9,225
-C0092,2026-04-20,Sud,Consegne,Inattivi,0,9,18.69,168.2,129,210
-C0093,2026-04-06,Nord-Ovest,Assistenza,Occasionali,10,36,20.78,748.22,35,224
-C0094,2026-03-21,Isole,Formazione,Inattivi,1,22,41.72,917.87,48,240
-C0095,2026-04-21,Centro,Consulenza,Molto attivi,40,61,57.22,3490.71,3,209
-C0096,2026-04-06,Centro,Abbonamenti,Occasionali,9,25,51.71,1292.84,33,224
-C0097,2026-04-13,Sud,Assistenza,Occasionali,11,36,43.63,1570.58,27,217
-C0098,2026-04-18,Nord-Est,Assistenza,Occasionali,10,16,39.93,638.84,28,212
-C0099,2026-04-26,Nord-Ovest,Consulenza,Molto attivi,28,57,57.76,3292.45,2,204
-C0100,2026-07-27,Sud,Formazione,Occasionali,8,34,24.97,848.92,10,112
-C0101,2026-04-22,Nord-Ovest,Consulenza,Molto attivi,43,86,72.28,6216.41,4,208
-C0102,2026-06-08,Estero,Formazione,Occasionali,7,27,46.19,1247.08,11,161
-C0103,2026-06-29,Estero,Abbonamenti,Occasionali,8,21,41.7,875.61,21,140
-C0104,2026-03-20,Nord-Est,Formazione,Molto attivi,28,66,69.29,4573.14,4,241
-C0105,2026-11-14,Nord-Est,Formazione,Recenti,1,1,46.32,46.32,2,2
-C0106,2026-04-07,Nord-Est,Consulenza,Occasionali,8,23,30.17,693.94,19,223
-C0107,2026-01-27,Centro,Consegne,Molto attivi,42,77,77.91,5998.83,4,293
-C0108,2026-07-11,Sud,Consulenza,Occasionali,13,36,38.72,1393.9,23,128
-C0109,2026-05-08,Nord-Est,Abbonamenti,Inattivi,0,9,37.59,338.3,114,192
-C0110,2026-03-23,Estero,Formazione,Inattivi,0,13,47.15,612.94,114,238
-C0111,2026-11-06,Nord-Ovest,Consegne,Recenti,4,4,16.84,67.37,1,10
-C0112,2026-10-08,Nord-Est,Abbonamenti,Recenti,4,4,34.94,139.78,5,39
-C0113,2026-10-16,Sud,Formazione,Recenti,3,3,31.61,94.83,4,31
-C0114,2026-03-01,Estero,Abbonamenti,Inattivi,0,19,33.24,631.63,103,260
-C0115,2026-11-08,Nord-Ovest,Consulenza,Recenti,2,2,17.68,35.36,4,8
-C0116,2026-08-06,Sud,Formazione,Occasionali,4,10,54.26,542.58,28,102
-C0117,2026-03-29,Sud,Abbonamenti,Molto attivi,28,52,53.57,2785.75,3,232
-C0118,2026-03-14,Centro,Abbonamenti,Inattivi,0,22,50.41,1109.02,101,247
-C0119,2026-08-06,Isole,Consulenza,Occasionali,10,23,38.01,874.23,22,102
-C0120,2026-04-26,Nord-Est,Assistenza,Inattivi,0,18,43.93,790.7,117,204
-C0121,2026-04-10,Estero,Formazione,Occasionali,12,31,32.31,1001.7,28,220
-C0122,2026-05-05,Estero,Formazione,Molto attivi,37,84,74.04,6219.74,3,195
-C0123,2026-03-10,Estero,Assistenza,Molto attivi,29,76,86.19,6550.82,4,251
-C0124,2026-10-28,Nord-Ovest,Assistenza,Recenti,4,4,20.56,82.22,1,19
-C0125,2026-04-01,Nord-Est,Formazione,Molto attivi,28,60,67.71,4062.74,2,229
-C0126,2026-01-06,Nord-Est,Formazione,Occasionali,8,21,43.78,919.32,25,314
-C0127,2026-06-04,Nord-Ovest,Assistenza,Molto attivi,32,81,54.73,4433.09,4,165
-C0128,2026-10-28,Nord-Ovest,Formazione,Recenti,3,3,25.1,75.31,4,19
-C0129,2026-03-22,Nord-Est,Consulenza,Inattivi,1,14,45.4,635.55,86,239
-C0130,2026-11-07,Nord-Est,Consegne,Recenti,5,5,19.6,97.99,3,9
-C0131,2026-10-27,Nord-Est,Consegne,Recenti,6,6,42.58,255.46,9,20
-C0132,2026-10-11,Nord-Est,Abbonamenti,Recenti,1,1,27.9,27.9,2,36
-C0133,2026-03-29,Estero,Consegne,Molto attivi,44,77,56.75,4369.86,1,232
-C0134,2026-11-03,Isole,Consegne,Recenti,2,2,31.94,63.87,0,13
-C0135,2026-02-25,Centro,Assistenza,Occasionali,7,23,51.35,1181.05,12,264
-C0136,2026-03-08,Estero,Assistenza,Occasionali,4,26,41.15,1069.99,31,253
-C0137,2026-03-24,Sud,Consegne,Molto attivi,31,82,63.3,5190.68,0,237
-C0138,2026-06-10,Estero,Consegne,Molto attivi,38,65,89.38,5809.63,2,159
-C0139,2026-04-29,Sud,Consulenza,Inattivi,1,12,54.17,650.06,26,201
-C0140,2026-01-19,Sud,Abbonamenti,Molto attivi,45,68,51.76,3519.73,4,301
-C0141,2026-03-13,Nord-Ovest,Consegne,Occasionali,4,13,57.87,752.34,19,248
-C0142,2026-04-22,Centro,Formazione,Molto attivi,22,49,54.1,2650.75,3,208
-C0143,2026-10-24,Estero,Abbonamenti,Recenti,6,6,48.85,293.09,3,23
-C0144,2026-06-15,Nord-Est,Consegne,Molto attivi,36,55,41.33,2273.09,2,154
-C0145,2026-02-23,Nord-Est,Formazione,Molto attivi,47,100,46.53,4652.78,2,266
-C0146,2026-03-11,Estero,Consulenza,Occasionali,12,32,58.03,1856.83,7,250
-C0147,2026-10-14,Sud,Consulenza,Recenti,6,6,33.55,201.3,3,33
-C0148,2026-01-25,Nord-Est,Consulenza,Molto attivi,45,94,89.8,8441.15,3,295
-C0149,2026-11-09,Estero,Formazione,Recenti,6,6,23.9,143.39,7,7
-C0150,2026-02-22,Centro,Formazione,Inattivi,0,6,48.85,293.07,109,267
-C0151,2026-05-27,Isole,Formazione,Molto attivi,46,69,62.3,4298.54,5,173
-C0152,2026-05-29,Sud,Consulenza,Occasionali,10,26,55.23,1436.11,15,171
-C0153,2026-05-19,Sud,Abbonamenti,Molto attivi,38,86,84.86,7297.65,3,181
-C0154,2026-02-15,Nord-Ovest,Consulenza,Inattivi,0,15,54.77,821.6,100,274
-C0155,2026-02-26,Nord-Est,Consulenza,Occasionali,13,34,24.65,838.15,32,263
-C0156,2026-06-16,Estero,Abbonamenti,Molto attivi,32,65,58.9,3828.67,2,153
-C0157,2026-04-08,Sud,Formazione,Inattivi,0,19,18.92,359.51,113,222
-C0158,2026-03-28,Centro,Consegne,Inattivi,1,23,54.94,1263.7,68,233
-C0159,2026-02-03,Isole,Assistenza,Inattivi,0,19,26.07,495.29,120,286
-C0160,2026-03-09,Nord-Ovest,Abbonamenti,Molto attivi,40,88,72.95,6419.96,2,252
-C0161,2026-02-12,Nord-Est,Assistenza,Molto attivi,34,86,52.08,4478.99,4,277
-C0162,2026-04-18,Nord-Est,Formazione,Molto attivi,41,68,49.01,3332.79,1,212
-C0163,2026-01-25,Nord-Est,Formazione,Inattivi,1,4,44.71,178.84,60,295
-C0164,2026-05-29,Nord-Est,Assistenza,Molto attivi,31,79,55.03,4347.27,2,171
-C0165,2026-08-04,Centro,Assistenza,Occasionali,11,16,58.72,939.53,5,104
-C0166,2026-01-12,Sud,Formazione,Inattivi,0,3,24.23,72.7,116,308
-C0167,2026-10-26,Centro,Consegne,Recenti,1,1,24.95,24.95,1,21
-C0168,2026-01-26,Centro,Formazione,Occasionali,4,24,38.35,920.49,7,294
-C0169,2026-01-16,Isole,Formazione,Molto attivi,44,96,50.21,4819.99,4,304
-C0170,2026-05-03,Isole,Formazione,Molto attivi,45,68,44.36,3016.79,4,197
-C0171,2026-03-15,Sud,Consegne,Molto attivi,41,65,76.17,4951.37,2,246
-C0172,2026-02-23,Centro,Consegne,Molto attivi,22,72,77.03,5546.07,2,266
-C0173,2026-06-09,Centro,Consulenza,Occasionali,10,21,20.22,424.64,15,160
-C0174,2026-10-14,Estero,Assistenza,Recenti,3,3,38.15,114.46,0,33
-C0175,2026-02-02,Nord-Est,Assistenza,Molto attivi,35,72,44.78,3223.99,5,287
-C0176,2026-04-09,Isole,Formazione,Molto attivi,46,73,67.34,4915.95,3,221
-C0177,2026-11-15,Centro,Abbonamenti,Recenti,1,1,46.93,46.93,0,1
-C0178,2026-06-11,Estero,Assistenza,Molto attivi,37,63,56.67,3569.9,3,158
-C0179,2026-04-15,Sud,Consulenza,Inattivi,0,10,31.47,314.66,120,215
-C0180,2026-10-09,Nord-Ovest,Assistenza,Recenti,6,6,19.05,114.28,11,38
-C0181,2026-11-13,Nord-Est,Consulenza,Recenti,3,3,42.57,127.71,2,3
-C0182,2026-10-17,Nord-Ovest,Abbonamenti,Recenti,3,3,22.82,68.45,8,30
-C0183,2026-04-03,Estero,Consegne,Inattivi,0,9,28.09,252.78,117,227
-C0184,2026-11-04,Isole,Formazione,Recenti,3,3,45.88,137.65,2,12
-C0185,2026-02-22,Centro,Consulenza,Occasionali,8,29,48.52,1407.18,8,267
-C0186,2026-03-18,Sud,Abbonamenti,Inattivi,0,22,27.71,609.61,127,243
-C0187,2026-02-20,Nord-Est,Assistenza,Molto attivi,28,57,72.35,4123.67,4,269
-C0188,2026-02-28,Centro,Formazione,Occasionali,10,35,59.15,2070.35,19,261
-C0189,2026-05-22,Nord-Ovest,Consulenza,Occasionali,7,32,51.81,1657.99,34,178
-C0190,2026-02-14,Isole,Assistenza,Occasionali,11,27,42.37,1144.12,13,275
-C0191,2026-03-14,Estero,Consegne,Molto attivi,29,49,40.2,1969.99,0,247
-C0192,2026-03-18,Nord-Est,Assistenza,Molto attivi,22,70,81.49,5704.64,2,243
-C0193,2026-03-04,Sud,Assistenza,Molto attivi,40,76,81.51,6194.81,3,257
-C0194,2026-11-12,Centro,Consegne,Recenti,4,4,26.34,105.37,1,4
-C0195,2026-04-09,Centro,Consulenza,Molto attivi,34,53,60.18,3189.58,5,221
-C0196,2026-11-09,Sud,Consegne,Recenti,1,1,39.67,39.67,5,7
-C0197,2026-01-29,Centro,Formazione,Molto attivi,26,50,55.27,2763.57,1,291
-C0198,2026-10-08,Isole,Consegne,Recenti,6,6,20.41,122.44,11,39
-C0199,2026-10-23,Centro,Abbonamenti,Recenti,1,1,23.05,23.05,5,24
-C0200,2026-03-29,Nord-Ovest,Consegne,Occasionali,7,22,21.11,464.39,18,232
-C0201,2026-05-11,Nord-Est,Consulenza,Inattivi,1,25,45.12,1127.99,41,189
-C0202,2026-10-18,Sud,Consulenza,Recenti,4,4,48.15,192.62,8,29
-C0203,2026-02-08,Estero,Formazione,Occasionali,4,16,46.4,742.4,32,281
-C0204,2026-06-13,Nord-Ovest,Formazione,Occasionali,6,11,50.83,559.08,18,156
-C0205,2026-06-17,Nord-Ovest,Consegne,Molto attivi,26,76,46.28,3517.36,3,152
-C0206,2026-07-02,Estero,Assistenza,Occasionali,7,14,44.98,629.69,8,137
-C0207,2026-03-14,Estero,Consulenza,Inattivi,1,21,18.22,382.71,45,247
-C0208,2026-03-13,Centro,Assistenza,Occasionali,13,27,28.5,769.39,17,248
-C0209,2026-07-14,Centro,Consulenza,Occasionali,11,37,21.44,793.43,35,125
-C0210,2026-05-27,Isole,Consegne,Occasionali,10,28,55.43,1552.08,33,173
-C0211,2026-03-25,Nord-Est,Consulenza,Inattivi,0,17,24.5,416.49,105,236
-C0212,2026-05-16,Centro,Consulenza,Inattivi,0,7,22.0,154.01,109,184
-C0213,2026-04-14,Estero,Abbonamenti,Molto attivi,30,82,87.17,7147.65,5,216
-C0214,2026-01-19,Nord-Ovest,Formazione,Inattivi,0,15,36.09,541.42,132,301
-C0215,2026-10-21,Nord-Ovest,Formazione,Recenti,6,6,31.95,191.73,7,26
-C0216,2026-10-27,Nord-Est,Consulenza,Recenti,2,2,23.87,47.73,6,20
-C0217,2026-04-17,Estero,Assistenza,Occasionali,8,32,28.72,918.96,29,213
-C0218,2026-04-14,Centro,Assistenza,Molto attivi,24,70,64.52,4516.24,1,216
-C0219,2026-04-12,Estero,Formazione,Occasionali,11,28,25.32,708.91,8,218
-C0220,2026-01-21,Centro,Assistenza,Inattivi,1,17,50.26,854.39,65,299
-C0221,2026-05-20,Nord-Ovest,Assistenza,Occasionali,4,10,26.49,264.89,17,180
-C0222,2026-01-04,Isole,Formazione,Molto attivi,45,76,51.19,3890.12,5,316
-C0223,2026-04-03,Estero,Assistenza,Inattivi,0,21,42.22,886.57,117,227
-C0224,2026-04-26,Nord-Ovest,Assistenza,Molto attivi,30,72,88.47,6369.95,3,204
-C0225,2026-07-22,Nord-Est,Consulenza,Occasionali,9,21,59.74,1254.48,25,117
-C0226,2026-06-18,Isole,Consulenza,Occasionali,10,27,47.26,1276.13,8,151
-C0227,2026-10-22,Sud,Formazione,Recenti,3,3,38.46,115.39,3,25
-C0228,2026-10-24,Centro,Assistenza,Recenti,4,4,45.71,182.86,3,23
-C0229,2026-10-27,Estero,Formazione,Recenti,3,3,31.75,95.26,3,20
-C0230,2026-11-01,Isole,Assistenza,Recenti,1,1,45.93,45.93,9,15
-C0231,2026-06-19,Centro,Assistenza,Molto attivi,38,84,43.09,3619.87,3,150
-C0232,2026-11-12,Centro,Abbonamenti,Recenti,3,3,47.88,143.64,1,4
-C0233,2026-03-23,Nord-Ovest,Formazione,Occasionali,13,18,47.61,856.92,5,238
-C0234,2026-02-27,Nord-Est,Abbonamenti,Inattivi,1,24,33.51,804.14,75,262
-C0235,2026-03-03,Isole,Assistenza,Inattivi,1,24,45.91,1101.79,4,258
-C0236,2026-10-10,Nord-Ovest,Abbonamenti,Recenti,2,2,36.26,72.52,5,37
-C0237,2026-07-26,Sud,Consulenza,Occasionali,8,22,44.78,985.25,14,113
-C0238,2026-05-05,Estero,Formazione,Inattivi,1,24,25.04,600.9,13,195
-C0239,2026-10-13,Estero,Consulenza,Recenti,6,6,30.52,183.09,1,34
-C0240,2026-01-19,Nord-Ovest,Consulenza,Molto attivi,40,74,65.06,4814.78,1,301
-C0241,2026-05-03,Estero,Abbonamenti,Inattivi,0,23,33.56,771.92,104,197
-C0242,2026-02-14,Estero,Abbonamenti,Inattivi,1,5,34.06,170.31,24,275
-C0243,2026-04-02,Sud,Abbonamenti,Molto attivi,38,89,72.11,6418.21,3,228
-C0244,2026-02-28,Nord-Est,Formazione,Molto attivi,41,81,40.27,3261.55,0,261
-C0245,2026-10-21,Centro,Consulenza,Recenti,1,1,48.09,48.09,3,26
-C0246,2026-04-24,Nord-Ovest,Assistenza,Molto attivi,39,86,47.77,4108.24,4,206
-C0247,2026-07-24,Isole,Consegne,Occasionali,4,24,32.93,790.38,19,115
-C0248,2026-03-07,Sud,Assistenza,Molto attivi,29,55,40.31,2216.96,2,254
-C0249,2026-06-09,Estero,Abbonamenti,Molto attivi,45,66,65.38,4315.02,5,160
-C0250,2026-05-20,Estero,Consegne,Inattivi,1,7,45.27,316.87,34,180
-C0251,2026-11-01,Estero,Consegne,Recenti,6,6,48.35,290.11,0,15
-C0252,2026-10-18,Sud,Consulenza,Recenti,2,2,29.49,58.99,9,29
-C0253,2026-04-02,Nord-Ovest,Consulenza,Inattivi,1,14,21.79,305.11,87,228
-C0254,2026-03-02,Isole,Assistenza,Inattivi,1,5,42.68,213.39,28,259
-C0255,2026-02-08,Nord-Ovest,Formazione,Molto attivi,39,67,40.38,2705.6,3,281
-C0256,2026-07-22,Nord-Est,Assistenza,Occasionali,8,22,25.46,560.1,20,117
-C0257,2026-06-20,Nord-Ovest,Consulenza,Occasionali,6,33,26.16,863.38,14,149
-C0258,2026-11-02,Nord-Ovest,Consegne,Recenti,5,5,15.46,77.28,7,14
-C0259,2026-06-30,Nord-Ovest,Assistenza,Occasionali,10,33,22.54,743.7,34,139
-C0260,2026-11-02,Centro,Consegne,Recenti,6,6,34.48,206.89,9,14
-C0261,2026-03-15,Isole,Consulenza,Inattivi,1,11,40.21,442.31,86,246
-C0262,2026-03-19,Estero,Formazione,Molto attivi,32,74,65.18,4823.52,5,242
-C0263,2026-02-21,Nord-Est,Abbonamenti,Occasionali,11,25,58.67,1466.67,35,268
-C0264,2026-10-28,Isole,Formazione,Recenti,5,5,48.78,243.9,2,19
-C0265,2026-05-03,Centro,Consulenza,Occasionali,7,17,47.14,801.38,7,197
-C0266,2026-10-18,Nord-Est,Consulenza,Recenti,6,6,43.43,260.6,1,29
-C0267,2026-04-10,Nord-Est,Formazione,Occasionali,6,33,56.76,1873.16,28,220
-C0268,2026-05-15,Centro,Assistenza,Inattivi,1,14,22.27,311.74,61,185
-C0269,2026-04-17,Sud,Consegne,Occasionali,12,23,27.37,629.48,23,213
-C0270,2026-10-13,Sud,Formazione,Recenti,6,6,37.81,226.85,7,34
-C0271,2026-03-01,Estero,Assistenza,Inattivi,1,8,52.34,418.76,2,260
-C0272,2026-10-09,Nord-Ovest,Formazione,Recenti,3,3,32.43,97.29,3,38
-C0273,2026-10-28,Nord-Est,Assistenza,Recenti,3,3,40.12,120.35,11,19
-C0274,2026-07-30,Nord-Est,Assistenza,Occasionali,7,15,46.56,698.36,18,109
-C0275,2026-01-03,Nord-Ovest,Assistenza,Inattivi,0,18,53.04,954.77,124,317
-C0276,2026-05-09,Centro,Abbonamenti,Inattivi,1,4,29.13,116.52,37,191
-C0277,2026-01-18,Centro,Consegne,Molto attivi,33,76,52.64,4000.49,0,302
-C0278,2026-05-16,Nord-Est,Consulenza,Molto attivi,45,83,73.07,6064.78,4,184
-C0279,2026-03-09,Estero,Abbonamenti,Inattivi,0,15,36.67,549.99,98,252
-C0280,2026-10-31,Nord-Est,Consulenza,Recenti,2,2,27.14,54.29,9,16
-C0281,2026-02-11,Sud,Consegne,Molto attivi,31,83,87.45,7258.29,0,278
-C0282,2026-06-01,Isole,Abbonamenti,Molto attivi,35,66,80.55,5316.37,2,168
-C0283,2026-10-21,Estero,Assistenza,Recenti,5,5,19.34,96.68,2,26
-C0284,2026-03-08,Isole,Consulenza,Occasionali,5,31,48.54,1504.74,26,253
-C0285,2026-05-20,Centro,Formazione,Occasionali,7,34,33.64,1143.62,18,180
-C0286,2026-10-21,Isole,Formazione,Recenti,6,6,40.95,245.72,4,26
-C0287,2026-02-06,Nord-Ovest,Abbonamenti,Inattivi,0,4,45.9,183.58,117,283
-C0288,2026-02-22,Sud,Formazione,Inattivi,0,8,30.56,244.45,110,267
-C0289,2026-02-11,Nord-Ovest,Abbonamenti,Occasionali,11,28,46.0,1287.9,20,278
-C0290,2026-03-07,Nord-Ovest,Consegne,Inattivi,0,16,35.48,567.7,102,254
-C0291,2026-11-14,Centro,Abbonamenti,Recenti,2,2,22.66,45.31,0,2
-C0292,2026-11-15,Estero,Consegne,Recenti,1,1,38.77,38.77,0,1
-C0293,2026-06-06,Centro,Consegne,Occasionali,6,32,44.73,1431.48,20,163
-C0294,2026-01-27,Isole,Consegne,Inattivi,0,20,36.09,721.76,122,293
-C0295,2026-05-17,Isole,Assistenza,Inattivi,0,20,37.58,751.52,111,183
-C0296,2026-02-21,Nord-Est,Consegne,Molto attivi,28,53,48.86,2589.46,4,268
-C0297,2026-05-19,Nord-Ovest,Assistenza,Molto attivi,30,51,81.48,4155.47,3,181
-C0298,2026-04-18,Nord-Est,Assistenza,Inattivi,1,10,28.11,281.08,50,212
-C0299,2026-04-05,Centro,Consegne,Inattivi,1,14,49.09,687.29,79,225
-C0300,2026-10-30,Centro,Abbonamenti,Recenti,5,5,35.73,178.63,10,17
-C0301,2026-03-08,Isole,Assistenza,Occasionali,12,29,34.8,1009.19,21,253
-C0302,2026-06-12,Centro,Abbonamenti,Molto attivi,25,67,76.94,5154.68,1,157
-C0303,2026-06-28,Isole,Consegne,Occasionali,12,32,47.24,1511.62,8,141
-C0304,2026-04-27,Sud,Assistenza,Molto attivi,37,66,64.87,4281.72,4,203
-C0305,2026-04-08,Isole,Consegne,Occasionali,8,34,44.91,1526.95,14,222
-C0306,2026-02-23,Nord-Ovest,Consegne,Inattivi,1,4,44.91,179.63,63,266
-C0307,2026-02-12,Sud,Formazione,Inattivi,1,20,30.96,619.19,47,277
-C0308,2026-03-30,Nord-Est,Formazione,Occasionali,13,30,28.78,863.32,11,231
-C0309,2026-04-30,Estero,Abbonamenti,Inattivi,1,8,33.81,270.47,46,200
-C0310,2026-03-19,Centro,Formazione,Occasionali,9,29,57.81,1676.6,33,242
-C0311,2026-04-04,Nord-Est,Consulenza,Occasionali,10,35,38.83,1359.02,25,226
-C0312,2026-03-19,Estero,Consulenza,Inattivi,0,22,28.46,626.12,134,242
-C0313,2026-10-15,Centro,Formazione,Recenti,6,6,16.58,99.46,3,32
-C0314,2026-10-16,Nord-Est,Consulenza,Recenti,1,1,47.88,47.88,11,31
-C0315,2026-08-03,Sud,Consulenza,Occasionali,8,34,49.89,1696.09,22,105
-C0316,2026-01-29,Estero,Assistenza,Inattivi,0,20,30.43,608.55,100,291
-C0317,2026-02-03,Centro,Abbonamenti,Molto attivi,28,63,62.18,3917.32,2,286
-C0318,2026-06-09,Isole,Formazione,Molto attivi,45,87,48.49,4218.2,2,160
-C0319,2026-05-02,Isole,Consegne,Inattivi,0,20,54.9,1098.02,124,198
-C0320,2026-05-17,Centro,Abbonamenti,Inattivi,1,25,54.86,1371.38,83,183
-C0321,2026-03-19,Nord-Est,Consegne,Molto attivi,42,66,49.46,3264.11,4,242
-C0322,2026-03-17,Estero,Consegne,Molto attivi,29,70,59.14,4139.86,1,244
-C0323,2026-07-31,Nord-Ovest,Assistenza,Occasionali,9,15,46.24,693.6,25,108
-C0324,2026-07-18,Sud,Abbonamenti,Occasionali,4,9,48.83,439.46,34,121
-C0325,2026-11-08,Estero,Assistenza,Recenti,2,2,39.97,79.93,8,8
-C0326,2026-01-16,Nord-Ovest,Abbonamenti,Inattivi,1,17,45.84,779.26,38,304
-C0327,2026-10-10,Centro,Formazione,Recenti,5,5,36.83,184.14,2,37
-C0328,2026-10-30,Nord-Est,Formazione,Recenti,6,6,48.0,288.03,3,17
-C0329,2026-02-22,Estero,Consulenza,Inattivi,1,7,29.03,203.19,31,267
-C0330,2026-05-01,Centro,Abbonamenti,Inattivi,0,9,52.17,469.55,110,199
-C0331,2026-01-29,Nord-Est,Abbonamenti,Inattivi,0,5,21.62,108.11,126,291
-C0332,2026-02-17,Centro,Assistenza,Occasionali,6,26,55.51,1443.18,24,272
-C0333,2026-05-03,Sud,Abbonamenti,Inattivi,1,13,26.2,340.58,47,197
-C0334,2026-11-12,Estero,Consegne,Recenti,1,1,19.1,19.1,0,4
-C0335,2026-06-21,Estero,Assistenza,Occasionali,13,27,58.68,1584.45,29,148
-C0336,2026-01-19,Isole,Consulenza,Inattivi,0,4,45.12,180.48,91,301
-C0337,2026-04-05,Nord-Ovest,Abbonamenti,Inattivi,1,24,53.6,1286.5,32,225
-C0338,2026-01-03,Sud,Consegne,Molto attivi,23,77,49.84,3837.86,0,317
-C0339,2026-11-08,Nord-Est,Consegne,Recenti,4,4,27.3,109.19,3,8
-C0340,2026-04-18,Sud,Consulenza,Inattivi,0,9,31.51,283.6,121,212
-C0341,2026-10-17,Sud,Abbonamenti,Recenti,4,4,27.75,110.99,0,30
-C0342,2026-06-15,Nord-Ovest,Consegne,Occasionali,9,36,40.01,1440.3,35,154
-C0343,2026-06-03,Nord-Ovest,Assistenza,Molto attivi,42,95,46.58,4425.19,4,166
-C0344,2026-01-11,Isole,Consegne,Inattivi,1,6,30.46,182.78,16,309
-C0345,2026-01-04,Sud,Consulenza,Occasionali,12,28,39.02,1092.62,28,316
-C0346,2026-10-11,Nord-Ovest,Assistenza,Recenti,1,1,38.95,38.95,9,36
-C0347,2026-05-19,Nord-Est,Formazione,Molto attivi,38,74,72.21,5343.75,1,181
-C0348,2026-03-01,Centro,Consulenza,Inattivi,1,24,49.36,1184.6,87,260
-C0349,2026-02-03,Centro,Consegne,Molto attivi,35,70,79.44,5560.49,3,286
-C0350,2026-06-19,Centro,Consegne,Occasionali,9,28,46.34,1297.46,20,150
-C0351,2026-03-02,Estero,Formazione,Occasionali,12,28,58.09,1626.63,29,259
-C0352,2026-01-08,Isole,Consegne,Inattivi,1,14,39.63,554.88,76,312
-C0353,2026-01-16,Nord-Ovest,Consegne,Molto attivi,24,77,77.13,5939.05,4,304
-C0354,2026-03-04,Nord-Est,Consulenza,Molto attivi,45,94,53.64,5041.88,4,257
-C0355,2026-04-30,Sud,Consegne,Occasionali,9,21,51.65,1084.66,9,200
-C0356,2026-03-16,Centro,Assistenza,Molto attivi,22,52,73.72,3833.54,5,245
-C0357,2026-04-03,Nord-Ovest,Assistenza,Occasionali,6,24,50.12,1202.76,23,227
-C0358,2026-04-13,Sud,Consegne,Inattivi,0,22,29.42,647.29,109,217
-C0359,2026-01-14,Centro,Abbonamenti,Molto attivi,38,77,65.03,5007.26,0,306
-C0360,2026-02-04,Estero,Consulenza,Inattivi,1,10,31.6,316.03,89,285
-C0361,2026-10-08,Isole,Consegne,Recenti,1,1,17.52,17.52,6,39
-C0362,2026-02-07,Estero,Consegne,Occasionali,8,18,21.42,385.56,24,282
-C0363,2026-11-09,Isole,Consulenza,Recenti,6,6,33.82,202.91,4,7
-C0364,2026-05-08,Centro,Consulenza,Inattivi,1,22,41.09,903.92,15,192
-C0365,2026-05-02,Sud,Consulenza,Molto attivi,41,76,82.88,6298.73,1,198
-C0366,2026-03-09,Sud,Abbonamenti,Occasionali,9,15,30.67,460.07,18,252
-C0367,2026-01-01,Estero,Consegne,Occasionali,11,33,43.48,1434.72,16,319
-C0368,2026-01-10,Isole,Abbonamenti,Molto attivi,23,50,72.6,3629.83,4,310
-C0369,2026-04-08,Isole,Formazione,Occasionali,9,21,37.4,785.34,12,222
-C0370,2026-03-05,Estero,Consegne,Inattivi,1,18,33.33,599.89,21,256
-C0371,2026-02-13,Nord-Ovest,Assistenza,Molto attivi,43,62,65.93,4087.92,4,276
-C0372,2026-01-25,Centro,Consulenza,Occasionali,8,21,48.03,1008.63,9,295
-C0373,2026-10-27,Isole,Assistenza,Recenti,2,2,43.86,87.72,10,20
-C0374,2026-01-03,Nord-Ovest,Formazione,Occasionali,12,29,54.95,1593.43,8,317
-C0375,2026-03-29,Centro,Consulenza,Molto attivi,29,53,51.21,2714.17,3,232
-C0376,2026-06-09,Sud,Abbonamenti,Molto attivi,35,71,52.59,3734.01,4,160
-C0377,2026-01-05,Centro,Assistenza,Inattivi,1,12,33.02,396.25,88,315
-C0378,2026-07-18,Nord-Est,Consulenza,Occasionali,10,37,31.76,1175.12,26,121
-C0379,2026-06-04,Estero,Consulenza,Occasionali,8,29,37.08,1075.42,6,165
-C0380,2026-01-22,Nord-Est,Assistenza,Molto attivi,46,82,56.74,4653.03,3,298
-C0381,2026-03-08,Sud,Assistenza,Inattivi,0,20,34.65,692.99,123,253
-C0382,2026-10-28,Centro,Abbonamenti,Recenti,4,4,39.21,156.83,0,19
-C0383,2026-05-20,Estero,Assistenza,Inattivi,1,23,54.22,1247.1,87,180
-C0384,2026-03-13,Centro,Abbonamenti,Inattivi,1,8,38.77,310.12,30,248
-C0385,2026-02-26,Nord-Ovest,Abbonamenti,Molto attivi,40,80,65.42,5233.67,2,263
-C0386,2026-10-21,Nord-Ovest,Formazione,Recenti,2,2,36.44,72.88,6,26
-C0387,2026-02-15,Estero,Formazione,Molto attivi,28,76,89.66,6814.08,0,274
-C0388,2026-04-27,Estero,Abbonamenti,Inattivi,1,9,36.0,323.99,80,203
-C0389,2026-06-04,Centro,Abbonamenti,Occasionali,8,32,55.34,1770.76,7,165
-C0390,2026-01-13,Isole,Assistenza,Inattivi,0,20,48.85,976.95,91,307
-C0391,2026-06-21,Centro,Formazione,Occasionali,7,29,55.14,1598.93,19,148
-C0392,2026-10-26,Estero,Abbonamenti,Recenti,6,6,29.89,179.33,6,21
-C0393,2026-02-27,Centro,Consegne,Occasionali,11,22,29.15,641.24,35,262
-C0394,2026-05-15,Centro,Consegne,Molto attivi,31,52,69.14,3595.32,1,185
-C0395,2026-11-14,Isole,Consegne,Recenti,1,1,46.86,46.86,1,2
-C0396,2026-04-25,Sud,Formazione,Occasionali,9,20,45.16,903.22,11,205
-C0397,2026-03-31,Nord-Ovest,Abbonamenti,Molto attivi,23,42,47.19,1982.03,3,230
-C0398,2026-05-27,Sud,Consegne,Molto attivi,45,99,78.26,7747.81,2,173
-C0399,2026-03-22,Centro,Formazione,Molto attivi,34,86,61.32,5273.31,1,239
-C0400,2026-03-28,Sud,Abbonamenti,Occasionali,8,27,52.14,1407.68,32,233
-C0401,2026-04-29,Nord-Ovest,Consulenza,Occasionali,6,19,30.45,578.57,17,201
-C0402,2026-10-09,Sud,Consulenza,Recenti,6,6,31.22,187.33,0,38
-C0403,2026-02-18,Isole,Consulenza,Molto attivi,47,94,55.63,5229.14,5,271
-C0404,2026-06-18,Isole,Abbonamenti,Occasionali,9,23,29.31,674.09,17,151
-C0405,2026-07-24,Nord-Ovest,Consegne,Occasionali,9,28,37.8,1058.3,20,115
-C0406,2026-03-10,Sud,Consegne,Occasionali,11,27,34.31,926.34,28,251
-C0407,2026-01-08,Sud,Consegne,Inattivi,0,12,19.2,230.44,118,312
-C0408,2026-01-21,Sud,Abbonamenti,Inattivi,0,7,31.43,219.98,92,299
-C0409,2026-04-29,Nord-Est,Abbonamenti,Occasionali,8,18,59.71,1074.72,18,201
-C0410,2026-05-08,Nord-Ovest,Assistenza,Inattivi,0,7,40.66,284.65,102,192
-C0411,2026-01-01,Centro,Consulenza,Inattivi,1,8,36.51,292.05,66,319
-C0412,2026-10-25,Nord-Est,Consulenza,Recenti,2,2,41.18,82.36,7,22
-C0413,2026-05-04,Nord-Est,Abbonamenti,Occasionali,11,20,43.18,863.54,25,196
-C0414,2026-03-03,Nord-Est,Assistenza,Molto attivi,41,81,75.84,6143.19,3,258
-C0415,2026-01-06,Nord-Ovest,Consegne,Occasionali,11,18,35.22,633.94,17,314
-C0416,2026-10-29,Sud,Consulenza,Recenti,5,5,38.62,193.08,8,18
-C0417,2026-04-12,Nord-Ovest,Consulenza,Inattivi,0,5,20.2,101.0,99,218
-C0418,2026-05-25,Estero,Consulenza,Molto attivi,23,69,56.22,3878.89,2,175
-C0419,2026-11-03,Nord-Est,Abbonamenti,Recenti,6,6,27.23,163.36,4,13
-C0420,2026-06-18,Centro,Consulenza,Molto attivi,44,84,43.39,3644.84,2,151
-C0421,2026-01-11,Estero,Formazione,Inattivi,0,11,18.03,198.38,111,309
-C0422,2026-03-31,Nord-Ovest,Assistenza,Inattivi,0,13,53.69,698.02,106,230
-C0423,2026-01-29,Sud,Abbonamenti,Occasionali,10,31,49.69,1540.33,21,291
-C0424,2026-06-08,Sud,Consegne,Molto attivi,32,54,65.26,3524.19,2,161
-C0425,2026-11-06,Sud,Formazione,Recenti,1,1,45.7,45.7,9,10
-C0426,2026-11-12,Estero,Formazione,Recenti,4,4,19.65,78.6,4,4
-C0427,2026-03-20,Isole,Abbonamenti,Molto attivi,29,51,53.35,2720.69,2,241
-C0428,2026-03-13,Nord-Est,Consegne,Occasionali,9,31,57.12,1770.79,6,248
-C0429,2026-11-09,Nord-Ovest,Assistenza,Recenti,6,6,22.22,133.32,3,7
-C0430,2026-01-30,Nord-Ovest,Consegne,Molto attivi,37,72,73.04,5258.64,4,290
-C0431,2026-03-19,Isole,Assistenza,Molto attivi,38,87,40.37,3511.9,2,242
-C0432,2026-01-30,Nord-Ovest,Assistenza,Occasionali,7,32,46.15,1476.8,10,290
-C0433,2026-07-06,Centro,Consegne,Occasionali,9,27,48.11,1299.09,13,133
-C0434,2026-03-24,Isole,Consulenza,Occasionali,5,14,54.91,768.72,9,237
-C0435,2026-05-15,Sud,Abbonamenti,Molto attivi,39,90,79.05,7114.92,0,185
-C0436,2026-04-21,Sud,Abbonamenti,Occasionali,5,10,31.85,318.55,13,209
-C0437,2026-01-10,Sud,Abbonamenti,Occasionali,12,29,32.12,931.6,14,310
-C0438,2026-02-25,Sud,Consulenza,Inattivi,1,4,31.01,124.03,51,264
-C0439,2026-05-14,Nord-Ovest,Formazione,Inattivi,0,3,25.47,76.41,109,186
-C0440,2026-01-04,Nord-Ovest,Consulenza,Occasionali,11,31,29.77,922.82,23,316
-C0441,2026-03-01,Nord-Est,Assistenza,Occasionali,11,26,21.87,568.71,26,260
-C0442,2026-11-08,Nord-Ovest,Abbonamenti,Recenti,6,6,16.83,101.01,6,8
-C0443,2026-03-11,Centro,Consegne,Occasionali,4,27,28.99,782.8,8,250
-C0444,2026-04-18,Centro,Consegne,Molto attivi,45,70,57.92,4054.5,2,212
-C0445,2026-05-09,Isole,Consegne,Inattivi,0,22,44.24,973.2,91,191
-C0446,2026-04-13,Sud,Abbonamenti,Inattivi,0,10,52.57,525.65,104,217
-C0447,2026-01-04,Isole,Abbonamenti,Molto attivi,35,81,73.98,5992.54,2,316
-C0448,2026-10-23,Nord-Est,Consulenza,Recenti,1,1,33.59,33.59,7,24
-C0449,2026-04-26,Centro,Abbonamenti,Occasionali,9,15,57.62,864.32,19,204
-C0450,2026-03-20,Nord-Ovest,Consulenza,Molto attivi,24,44,74.84,3293.15,5,241
-C0451,2026-11-14,Isole,Consegne,Recenti,1,1,47.38,47.38,0,2
-C0452,2026-01-12,Nord-Est,Assistenza,Inattivi,1,12,18.75,224.98,34,308
-C0453,2026-07-26,Centro,Abbonamenti,Occasionali,13,26,37.27,969.06,16,113
-C0454,2026-02-26,Nord-Est,Formazione,Occasionali,5,24,30.93,742.41,32,263
-C0455,2026-10-14,Sud,Abbonamenti,Recenti,2,2,28.35,56.69,6,33
-C0456,2026-01-31,Sud,Abbonamenti,Molto attivi,23,43,58.16,2501.09,1,289
-C0457,2026-05-22,Sud,Consulenza,Molto attivi,29,66,65.51,4323.44,3,178
-C0458,2026-02-16,Centro,Formazione,Occasionali,9,15,35.69,535.32,24,273
-C0459,2026-04-11,Isole,Abbonamenti,Molto attivi,28,73,73.91,5395.65,0,219
-C0460,2026-01-14,Estero,Consulenza,Molto attivi,45,81,73.04,5916.16,0,306
-C0461,2026-05-02,Nord-Ovest,Consegne,Inattivi,1,13,31.6,410.84,42,198
-C0462,2026-03-23,Sud,Abbonamenti,Occasionali,7,18,51.66,929.89,26,238
-C0463,2026-01-31,Centro,Consegne,Molto attivi,47,75,79.15,5936.27,1,289
-C0464,2026-07-04,Nord-Ovest,Consegne,Occasionali,10,35,46.59,1630.67,15,135
-C0465,2026-01-14,Isole,Formazione,Inattivi,0,3,48.23,144.69,123,306
-C0466,2026-04-11,Nord-Est,Consulenza,Inattivi,0,5,38.44,192.18,127,219
-C0467,2026-11-07,Sud,Formazione,Recenti,5,5,30.42,152.1,5,9
-C0468,2026-10-11,Estero,Formazione,Recenti,1,1,39.68,39.68,6,36
-C0469,2026-05-30,Estero,Consulenza,Molto attivi,25,76,82.33,6257.28,2,170
-C0470,2026-01-23,Sud,Abbonamenti,Inattivi,0,23,33.43,768.99,104,297
-C0471,2026-07-20,Centro,Abbonamenti,Occasionali,11,20,38.38,767.56,22,119
-C0472,2026-02-13,Nord-Est,Formazione,Inattivi,0,22,20.39,448.58,125,276
-C0473,2026-03-03,Nord-Ovest,Abbonamenti,Molto attivi,30,80,54.0,4320.32,1,258
-C0474,2026-07-11,Isole,Formazione,Occasionali,6,23,20.34,467.79,22,128
-C0475,2026-02-03,Centro,Consegne,Occasionali,9,26,42.8,1112.75,8,286
-C0476,2026-10-26,Nord-Est,Abbonamenti,Recenti,5,5,32.65,163.23,2,21
-C0477,2026-04-02,Nord-Est,Assistenza,Occasionali,13,31,58.69,1819.41,22,228
-C0478,2026-03-28,Isole,Abbonamenti,Inattivi,0,14,31.26,437.65,92,233
-C0479,2026-05-12,Sud,Formazione,Inattivi,0,7,27.54,192.76,98,188
-C0480,2026-11-08,Isole,Assistenza,Recenti,4,4,38.53,154.11,3,8
-C0481,2026-05-09,Sud,Consulenza,Occasionali,13,18,39.11,704.02,25,191
-C0482,2026-01-04,Centro,Consulenza,Inattivi,1,16,52.94,847.12,45,316
-C0483,2026-04-21,Nord-Est,Consegne,Molto attivi,33,78,83.12,6483.45,5,209
-C0484,2026-10-19,Estero,Consegne,Recenti,6,6,22.91,137.44,3,28
-C0485,2026-01-13,Isole,Consulenza,Molto attivi,37,56,47.48,2658.93,5,307
-C0486,2026-05-14,Estero,Formazione,Occasionali,8,16,31.3,500.83,24,186
-C0487,2026-05-04,Nord-Est,Formazione,Occasionali,10,23,24.51,563.63,11,196
-C0488,2026-01-30,Nord-Est,Formazione,Inattivi,0,14,18.06,252.79,103,290
-C0489,2026-05-04,Isole,Consulenza,Occasionali,4,14,49.3,690.14,25,196
-C0490,2026-10-16,Isole,Formazione,Recenti,6,6,47.04,282.25,1,31
-C0491,2026-10-27,Nord-Ovest,Formazione,Recenti,6,6,41.89,251.31,11,20
-C0492,2026-10-12,Nord-Est,Formazione,Recenti,4,4,32.33,129.31,9,35
-C0493,2026-11-08,Estero,Assistenza,Recenti,3,3,47.54,142.61,8,8
-C0494,2026-03-26,Nord-Est,Abbonamenti,Inattivi,0,3,26.91,80.72,115,235
-C0495,2026-11-04,Estero,Consulenza,Recenti,2,2,47.21,94.41,7,12
-C0496,2026-05-30,Sud,Assistenza,Occasionali,13,24,35.06,841.54,32,170
-C0497,2026-11-09,Centro,Abbonamenti,Recenti,5,5,48.25,241.25,6,7
-C0498,2026-10-10,Nord-Est,Abbonamenti,Recenti,4,4,19.33,77.3,1,37
-C0499,2026-02-03,Estero,Consegne,Molto attivi,29,69,51.66,3564.74,4,286
-C0500,2026-03-05,Isole,Assistenza,Occasionali,5,16,22.03,352.5,18,256
-C0501,2026-04-30,Isole,Consulenza,Inattivi,0,20,46.51,930.12,132,200
-C0502,2026-08-07,Nord-Ovest,Consegne,Occasionali,12,32,48.5,1552.12,10,101
-C0503,2026-05-05,Estero,Abbonamenti,Molto attivi,29,83,50.1,4158.31,1,195
-C0504,2026-01-13,Estero,Abbonamenti,Molto attivi,42,85,83.81,7123.73,5,307
-C0505,2026-03-29,Isole,Abbonamenti,Molto attivi,39,61,84.74,5169.11,4,232
-C0506,2026-01-02,Centro,Formazione,Occasionali,6,27,20.9,564.26,18,318
-C0507,2026-04-16,Nord-Ovest,Consegne,Molto attivi,28,63,78.74,4960.54,3,214
-C0508,2026-05-31,Sud,Consegne,Molto attivi,27,51,79.02,4030.04,2,169
-C0509,2026-01-11,Nord-Est,Assistenza,Inattivi,0,6,20.6,123.62,94,309
-C0510,2026-04-05,Nord-Est,Abbonamenti,Occasionali,11,35,55.66,1948.08,10,225
-C0511,2026-04-21,Nord-Est,Abbonamenti,Inattivi,1,12,40.19,482.31,56,209
-C0512,2026-10-30,Nord-Ovest,Consegne,Recenti,6,6,25.98,155.86,6,17
-C0513,2026-02-02,Nord-Est,Abbonamenti,Inattivi,1,11,32.45,356.96,6,287
-C0514,2026-06-12,Sud,Consulenza,Molto attivi,34,73,71.19,5197.19,4,157
-C0515,2026-10-22,Nord-Est,Consegne,Recenti,6,6,21.23,127.37,9,25
-C0516,2026-02-14,Sud,Formazione,Inattivi,0,12,46.79,561.47,110,275
-C0517,2026-11-09,Centro,Abbonamenti,Recenti,3,3,46.94,140.82,4,7
-C0518,2026-06-02,Centro,Consulenza,Occasionali,10,30,41.01,1230.37,24,167
-C0519,2026-06-06,Sud,Abbonamenti,Occasionali,8,17,27.37,465.23,15,163
-C0520,2026-03-10,Centro,Assistenza,Molto attivi,40,86,75.4,6484.77,4,251
-C0521,2026-05-11,Estero,Abbonamenti,Molto attivi,31,61,56.42,3441.68,3,189
-C0522,2026-02-08,Isole,Consulenza,Inattivi,1,16,24.65,394.43,66,281
-C0523,2026-11-13,Nord-Est,Assistenza,Recenti,3,3,35.52,106.56,1,3
-C0524,2026-10-08,Isole,Consegne,Recenti,6,6,47.26,283.53,5,39
-C0525,2026-04-21,Nord-Est,Formazione,Occasionali,8,22,58.14,1279.04,22,209
-C0526,2026-04-13,Nord-Ovest,Consegne,Inattivi,0,18,36.4,655.16,98,217
-C0527,2026-02-13,Isole,Consulenza,Molto attivi,43,82,79.86,6548.43,2,276
-C0528,2026-01-06,Nord-Ovest,Consegne,Occasionali,12,31,55.88,1732.28,16,314
-C0529,2026-01-21,Centro,Formazione,Occasionali,8,20,29.48,589.53,15,299
-C0530,2026-04-02,Centro,Abbonamenti,Inattivi,1,23,36.43,837.8,49,228
-C0531,2026-10-18,Estero,Formazione,Recenti,3,3,16.03,48.08,4,29
-C0532,2026-02-04,Sud,Assistenza,Molto attivi,25,65,80.91,5258.87,5,285
-C0533,2026-04-25,Centro,Formazione,Occasionali,12,27,34.0,918.11,32,205
-C0534,2026-04-14,Sud,Abbonamenti,Occasionali,12,22,20.2,444.39,14,216
-C0535,2026-04-06,Nord-Est,Consulenza,Inattivi,0,8,18.66,149.3,102,224
-C0536,2026-07-27,Estero,Formazione,Occasionali,10,28,26.29,736.06,27,112
-C0537,2026-07-27,Nord-Est,Abbonamenti,Occasionali,6,20,55.75,1115.01,25,112
-C0538,2026-10-31,Centro,Consulenza,Recenti,6,6,27.23,163.36,11,16
-C0539,2026-05-08,Estero,Abbonamenti,Molto attivi,42,60,71.6,4295.72,3,192
-C0540,2026-02-08,Isole,Consulenza,Inattivi,1,21,40.96,860.16,48,281
-C0541,2026-03-15,Nord-Est,Consulenza,Occasionali,13,38,48.32,1836.24,28,246
-C0542,2026-04-19,Nord-Est,Formazione,Molto attivi,40,67,62.28,4172.98,2,211
-C0543,2026-05-14,Centro,Consegne,Molto attivi,37,65,72.71,4726.28,3,186
-C0544,2026-01-22,Centro,Consulenza,Molto attivi,32,56,64.79,3628.21,0,298
-C0545,2026-01-27,Sud,Consegne,Molto attivi,27,76,53.67,4078.97,3,293
-C0546,2026-06-24,Centro,Consegne,Occasionali,11,38,56.11,2132.31,10,145
-C0547,2026-05-07,Sud,Formazione,Occasionali,6,15,20.19,302.8,30,193
-C0548,2026-10-24,Nord-Est,Formazione,Recenti,2,2,24.5,48.99,9,23
-C0549,2026-07-09,Nord-Ovest,Abbonamenti,Occasionali,6,25,39.34,983.44,18,130
-C0550,2026-02-10,Isole,Consegne,Molto attivi,40,68,61.47,4179.74,5,279
-C0551,2026-03-14,Sud,Abbonamenti,Molto attivi,24,56,53.98,3022.98,5,247
-C0552,2026-04-30,Nord-Ovest,Consulenza,Molto attivi,37,85,86.22,7328.9,1,200
-C0553,2026-04-15,Centro,Consegne,Inattivi,1,24,22.47,539.29,69,215
-C0554,2026-02-13,Sud,Consegne,Inattivi,1,10,45.59,455.86,63,276
-C0555,2026-01-16,Centro,Formazione,Molto attivi,28,64,42.33,2709.37,1,304
-C0556,2026-10-10,Nord-Ovest,Abbonamenti,Recenti,6,6,33.74,202.41,3,37
-C0557,2026-01-30,Sud,Consulenza,Molto attivi,46,66,60.86,4016.45,2,290
-C0558,2026-03-29,Centro,Assistenza,Occasionali,8,28,37.57,1052.02,19,232
-C0559,2026-05-24,Nord-Ovest,Assistenza,Occasionali,6,32,50.05,1601.53,6,176
-C0560,2026-10-17,Isole,Formazione,Recenti,1,1,46.71,46.71,5,30
-C0561,2026-05-23,Estero,Abbonamenti,Molto attivi,37,71,49.97,3547.61,3,177
-C0562,2026-02-13,Nord-Ovest,Abbonamenti,Occasionali,5,16,52.6,841.56,21,276
-C0563,2026-03-13,Nord-Ovest,Consulenza,Inattivi,0,22,41.48,912.62,106,248
-C0564,2026-01-02,Nord-Est,Consegne,Occasionali,8,22,29.72,653.76,9,318
-C0565,2026-05-03,Estero,Consegne,Inattivi,1,15,27.97,419.52,78,197
-C0566,2026-04-13,Estero,Consegne,Molto attivi,23,58,76.97,4464.11,4,217
-C0567,2026-11-02,Isole,Assistenza,Recenti,5,5,16.63,83.13,4,14
-C0568,2026-01-13,Estero,Formazione,Molto attivi,30,53,72.59,3847.03,5,307
-C0569,2026-10-19,Estero,Formazione,Recenti,4,4,33.83,135.34,3,28
-C0570,2026-07-22,Nord-Est,Abbonamenti,Occasionali,6,33,21.42,706.85,5,117
-C0571,2026-07-21,Estero,Formazione,Occasionali,10,37,36.13,1336.76,20,118
-C0572,2026-01-02,Nord-Ovest,Assistenza,Occasionali,8,22,25.06,551.26,7,318
-C0573,2026-06-10,Sud,Formazione,Occasionali,4,25,58.49,1462.24,17,159
-C0574,2026-06-05,Sud,Formazione,Occasionali,8,21,30.26,635.54,30,164
-C0575,2026-01-01,Nord-Est,Assistenza,Inattivi,0,3,47.71,143.14,95,319
-C0576,2026-01-27,Centro,Formazione,Occasionali,6,30,48.14,1444.17,31,293
-C0577,2026-05-06,Estero,Abbonamenti,Inattivi,0,22,29.69,653.14,121,194
-C0578,2026-07-03,Isole,Consulenza,Occasionali,7,30,33.74,1012.35,9,136
-C0579,2026-01-02,Nord-Est,Assistenza,Inattivi,1,11,19.17,210.86,49,318
-C0580,2026-10-25,Estero,Abbonamenti,Recenti,3,3,48.07,144.22,7,22
-C0581,2026-02-16,Nord-Est,Formazione,Occasionali,10,25,23.99,599.77,11,273
-C0582,2026-06-05,Centro,Assistenza,Molto attivi,30,69,89.26,6159.17,0,164
-C0583,2026-05-14,Centro,Consegne,Molto attivi,38,56,59.29,3320.18,0,186
-C0584,2026-11-15,Sud,Consegne,Recenti,1,1,33.32,33.32,1,1
-C0585,2026-11-13,Isole,Assistenza,Recenti,3,3,19.15,57.45,3,3
-C0586,2026-11-08,Sud,Consegne,Recenti,3,3,39.34,118.03,4,8
-C0587,2026-07-02,Nord-Ovest,Abbonamenti,Occasionali,5,25,30.0,750.05,20,137
-C0588,2026-10-31,Centro,Abbonamenti,Recenti,1,1,17.66,17.66,5,16
-C0589,2026-01-27,Estero,Consulenza,Occasionali,5,16,59.56,952.92,13,293
-C0590,2026-01-28,Centro,Assistenza,Occasionali,10,32,25.89,828.45,35,292
-C0591,2026-03-23,Isole,Consegne,Molto attivi,46,92,48.92,4500.99,0,238
-C0592,2026-05-25,Isole,Assistenza,Molto attivi,47,94,62.15,5841.91,5,175
-C0593,2026-10-23,Centro,Assistenza,Recenti,2,2,47.68,95.36,8,24
-C0594,2026-05-13,Centro,Abbonamenti,Molto attivi,28,59,72.55,4280.19,0,187
-C0595,2026-10-30,Centro,Consegne,Recenti,2,2,46.54,93.09,10,17
-C0596,2026-04-07,Nord-Est,Assistenza,Molto attivi,47,82,84.89,6960.67,5,223
-C0597,2026-10-15,Nord-Ovest,Consegne,Recenti,1,1,25.77,25.77,5,32
-C0598,2026-03-19,Sud,Abbonamenti,Molto attivi,25,72,49.45,3560.34,0,242
-C0599,2026-05-20,Estero,Abbonamenti,Molto attivi,44,82,57.29,4697.63,1,180
-C0600,2026-04-11,Isole,Formazione,Molto attivi,22,46,69.2,3183.07,4,219
+C0001,2026-05-07,Nord-Ovest,Assistenza,Inattivi,0,3,40.31,120.92,133,193
+C0002,2026-06-11,Sud,Assistenza,Molto attivi,23,51,67.2,3427.16,4,158
+C0003,2026-10-31,Centro,Consegne,Recenti,6,6,47.9,287.37,4,16
+C0004,2026-10-24,Nord-Ovest,Formazione,Recenti,1,1,42.13,42.13,6,23
+C0005,2026-04-10,Estero,Abbonamenti,Occasionali,8,33,42.69,1408.65,21,220
+C0006,2026-03-21,Sud,Abbonamenti,Molto attivi,32,50,84.12,4205.75,0,240
+C0007,2026-05-13,Isole,Consulenza,Molto attivi,24,73,60.22,4396.03,4,187
+C0008,2026-04-07,Sud,Consegne,Occasionali,8,22,51.65,1136.35,21,223
+C0009,2026-02-12,Nord-Est,Assistenza,Occasionali,6,12,48.31,579.68,22,277
+C0010,2026-06-03,Isole,Consulenza,Molto attivi,33,70,77.07,5394.9,5,166
+C0011,2026-02-09,Nord-Est,Formazione,Occasionali,7,33,59.4,1960.16,14,280
+C0012,2026-02-14,Nord-Ovest,Abbonamenti,Inattivi,1,24,32.09,770.18,48,275
+C0013,2026-10-29,Nord-Est,Assistenza,Recenti,4,4,35.08,140.31,2,18
+C0014,2026-06-07,Sud,Assistenza,Molto attivi,27,52,63.16,3284.47,5,162
+C0015,2026-05-01,Isole,Consegne,Molto attivi,29,83,70.04,5813.12,5,199
+C0016,2026-01-12,Nord-Est,Consegne,Molto attivi,44,91,40.71,3704.99,1,308
+C0017,2026-04-17,Estero,Abbonamenti,Molto attivi,33,70,65.18,4562.48,4,213
+C0018,2026-07-04,Estero,Consulenza,Occasionali,5,27,24.98,674.39,28,135
+C0019,2026-05-22,Nord-Est,Assistenza,Molto attivi,28,71,48.95,3475.6,3,178
+C0020,2026-05-01,Sud,Assistenza,Occasionali,9,19,52.29,993.46,23,199
+C0021,2026-11-14,Nord-Est,Consulenza,Recenti,2,2,16.34,32.67,2,2
+C0022,2026-10-09,Centro,Assistenza,Recenti,4,4,48.61,194.42,7,38
+C0023,2026-06-17,Sud,Abbonamenti,Molto attivi,30,82,66.63,5464.04,3,152
+C0024,2026-04-11,Nord-Est,Consulenza,Molto attivi,25,74,47.89,3543.65,3,219
+C0025,2026-04-26,Sud,Consegne,Inattivi,1,14,21.77,304.72,16,204
+C0026,2026-04-23,Sud,Formazione,Molto attivi,43,63,49.76,3134.82,3,207
+C0027,2026-10-29,Centro,Assistenza,Recenti,5,5,15.56,77.8,0,18
+C0028,2026-03-02,Isole,Consulenza,Occasionali,11,17,34.92,593.71,26,259
+C0029,2026-10-21,Sud,Consegne,Recenti,1,1,33.9,33.9,5,26
+C0030,2026-05-24,Isole,Assistenza,Occasionali,12,33,41.41,1366.52,31,176
+C0031,2026-10-11,Nord-Ovest,Assistenza,Recenti,1,1,44.94,44.94,2,36
+C0032,2026-05-07,Nord-Ovest,Consegne,Inattivi,1,25,22.33,558.15,52,193
+C0033,2026-01-02,Centro,Consulenza,Inattivi,1,7,39.76,278.32,12,318
+C0034,2026-11-06,Nord-Est,Assistenza,Recenti,1,1,36.26,36.26,10,10
+C0035,2026-02-22,Centro,Assistenza,Molto attivi,22,54,42.33,2285.66,2,267
+C0036,2026-10-23,Estero,Formazione,Recenti,5,5,22.06,110.32,0,24
+C0037,2026-02-22,Estero,Consegne,Inattivi,1,18,38.81,698.54,68,267
+C0038,2026-04-16,Nord-Est,Assistenza,Molto attivi,42,85,59.07,5020.64,3,214
+C0039,2026-03-25,Nord-Ovest,Abbonamenti,Occasionali,9,15,47.74,716.06,29,236
+C0040,2026-10-18,Estero,Consulenza,Recenti,1,1,49.3,49.3,3,29
+C0041,2026-03-06,Nord-Est,Consulenza,Molto attivi,44,74,50.47,3734.98,4,255
+C0042,2026-07-04,Centro,Assistenza,Occasionali,6,11,21.72,238.95,21,135
+C0043,2026-11-05,Sud,Assistenza,Recenti,6,6,25.41,152.46,9,11
+C0044,2026-10-19,Nord-Est,Assistenza,Recenti,5,5,36.87,184.34,2,28
+C0045,2026-04-14,Estero,Consegne,Inattivi,0,13,39.24,510.1,120,216
+C0046,2026-10-28,Isole,Consegne,Recenti,3,3,44.78,134.33,1,19
+C0047,2026-07-06,Nord-Ovest,Abbonamenti,Occasionali,9,18,42.35,762.23,29,133
+C0048,2026-11-01,Nord-Ovest,Consulenza,Recenti,4,4,44.35,177.4,6,15
+C0049,2026-11-01,Nord-Ovest,Abbonamenti,Recenti,3,3,37.07,111.2,10,15
+C0050,2026-10-20,Isole,Formazione,Recenti,2,2,31.05,62.11,11,27
+C0051,2026-05-02,Estero,Consegne,Molto attivi,41,88,47.48,4177.95,0,198
+C0052,2026-10-16,Centro,Abbonamenti,Recenti,6,6,26.51,159.06,7,31
+C0053,2026-02-05,Sud,Formazione,Occasionali,9,25,35.22,880.6,14,284
+C0054,2026-11-02,Sud,Consegne,Recenti,2,2,45.88,91.75,2,14
+C0055,2026-11-02,Centro,Formazione,Recenti,4,4,46.55,186.18,5,14
+C0056,2026-07-06,Nord-Est,Assistenza,Occasionali,4,29,25.62,742.92,13,133
+C0057,2026-10-31,Centro,Consegne,Recenti,4,4,23.8,95.21,7,16
+C0058,2026-03-21,Sud,Assistenza,Molto attivi,40,72,54.68,3936.91,4,240
+C0059,2026-01-17,Isole,Consulenza,Occasionali,8,34,23.72,806.37,10,303
+C0060,2026-04-24,Isole,Assistenza,Inattivi,0,19,43.71,830.57,93,206
+C0061,2026-01-31,Isole,Abbonamenti,Molto attivi,42,73,69.15,5047.77,4,289
+C0062,2026-05-02,Estero,Formazione,Occasionali,8,14,43.22,605.03,12,198
+C0063,2026-04-12,Centro,Formazione,Inattivi,1,24,33.96,815.12,11,218
+C0064,2026-02-02,Estero,Assistenza,Inattivi,0,24,31.1,746.46,120,287
+C0065,2026-02-19,Estero,Consulenza,Occasionali,11,24,53.84,1292.05,6,270
+C0066,2026-02-20,Nord-Ovest,Formazione,Molto attivi,37,91,80.36,7312.79,3,269
+C0067,2026-01-22,Estero,Formazione,Molto attivi,41,71,42.28,3001.91,5,298
+C0068,2026-10-31,Nord-Est,Consegne,Recenti,1,1,26.53,26.53,7,16
+C0069,2026-04-26,Isole,Formazione,Molto attivi,29,71,86.74,6158.21,4,204
+C0070,2026-11-12,Isole,Consegne,Recenti,2,2,31.85,63.71,0,4
+C0071,2026-06-08,Estero,Consulenza,Occasionali,5,17,53.05,901.79,24,161
+C0072,2026-03-04,Estero,Formazione,Molto attivi,46,78,43.87,3421.79,0,257
+C0073,2026-10-12,Nord-Est,Consegne,Recenti,2,2,17.58,35.16,9,35
+C0074,2026-01-11,Nord-Ovest,Assistenza,Occasionali,6,12,25.4,304.79,13,309
+C0075,2026-01-28,Sud,Assistenza,Inattivi,0,5,23.85,119.24,97,292
+C0076,2026-06-01,Sud,Consegne,Molto attivi,29,76,58.47,4443.5,0,168
+C0077,2026-01-30,Sud,Consulenza,Inattivi,0,3,39.42,118.26,111,290
+C0078,2026-03-05,Estero,Formazione,Molto attivi,39,74,85.07,6295.36,4,256
+C0079,2026-01-08,Estero,Abbonamenti,Occasionali,13,30,55.1,1652.86,9,312
+C0080,2026-06-17,Estero,Assistenza,Molto attivi,47,96,66.54,6388.27,5,152
+C0081,2026-10-09,Estero,Formazione,Recenti,5,5,41.29,206.45,11,38
+C0082,2026-06-22,Sud,Abbonamenti,Occasionali,9,35,56.5,1977.52,18,147
+C0083,2026-05-06,Sud,Consegne,Inattivi,0,9,45.81,412.27,114,194
+C0084,2026-03-15,Estero,Assistenza,Occasionali,4,23,44.3,1018.86,21,246
+C0085,2026-02-15,Nord-Ovest,Formazione,Occasionali,11,24,58.76,1410.15,35,274
+C0086,2026-03-29,Estero,Formazione,Inattivi,0,14,42.72,598.13,107,232
+C0087,2026-03-08,Nord-Est,Consulenza,Occasionali,6,21,34.51,724.74,21,253
+C0088,2026-01-30,Nord-Est,Abbonamenti,Inattivi,0,15,21.23,318.44,119,290
+C0089,2026-04-21,Sud,Formazione,Inattivi,1,23,26.54,610.44,54,209
+C0090,2026-01-08,Centro,Consegne,Occasionali,8,31,51.22,1587.91,10,312
+C0091,2026-05-04,Sud,Abbonamenti,Occasionali,12,17,36.67,623.46,33,196
+C0092,2026-05-18,Sud,Abbonamenti,Occasionali,8,18,26.01,468.22,34,182
+C0093,2026-02-01,Centro,Consegne,Inattivi,1,10,20.59,205.92,12,288
+C0094,2026-05-24,Sud,Consulenza,Occasionali,12,19,33.2,630.88,32,176
+C0095,2026-03-01,Nord-Est,Consulenza,Inattivi,0,22,38.31,842.85,97,260
+C0096,2026-01-07,Centro,Consulenza,Molto attivi,30,71,77.38,5493.71,0,313
+C0097,2026-01-19,Centro,Consulenza,Inattivi,1,24,53.12,1274.93,57,301
+C0098,2026-05-02,Centro,Consulenza,Occasionali,4,10,55.28,552.76,18,198
+C0099,2026-03-18,Centro,Consulenza,Molto attivi,26,52,62.47,3248.56,2,243
+C0100,2026-04-14,Isole,Assistenza,Inattivi,0,21,53.48,1123.16,128,216
+C0101,2026-04-06,Isole,Formazione,Molto attivi,45,76,61.1,4643.86,2,224
+C0102,2026-03-06,Centro,Abbonamenti,Molto attivi,27,54,67.88,3665.67,5,255
+C0103,2026-04-22,Nord-Est,Abbonamenti,Molto attivi,42,75,55.27,4145.45,2,208
+C0104,2026-05-11,Nord-Est,Assistenza,Occasionali,8,22,50.0,1100.02,22,189
+C0105,2026-07-17,Estero,Formazione,Occasionali,10,36,30.2,1087.29,30,122
+C0106,2026-11-11,Nord-Ovest,Formazione,Recenti,2,2,26.79,53.59,3,5
+C0107,2026-05-29,Nord-Est,Assistenza,Molto attivi,23,52,80.2,4170.28,2,171
+C0108,2026-03-26,Sud,Formazione,Molto attivi,41,63,69.76,4394.61,4,235
+C0109,2026-06-19,Estero,Formazione,Molto attivi,46,75,44.51,3337.89,1,150
+C0110,2026-11-08,Nord-Ovest,Assistenza,Recenti,3,3,40.56,121.69,6,8
+C0111,2026-05-06,Isole,Assistenza,Inattivi,1,11,41.79,459.68,77,194
+C0112,2026-04-10,Centro,Consulenza,Molto attivi,37,59,46.21,2726.54,5,220
+C0113,2026-03-12,Sud,Formazione,Inattivi,1,5,43.27,216.34,55,249
+C0114,2026-03-02,Centro,Assistenza,Occasionali,5,29,25.61,742.71,14,259
+C0115,2026-01-19,Centro,Consulenza,Inattivi,0,18,31.75,571.54,133,301
+C0116,2026-10-12,Centro,Consulenza,Recenti,5,5,30.08,150.41,5,35
+C0117,2026-01-04,Isole,Assistenza,Inattivi,0,6,25.4,152.43,115,316
+C0118,2026-05-19,Nord-Ovest,Assistenza,Molto attivi,23,58,88.59,5138.3,1,181
+C0119,2026-04-01,Isole,Consulenza,Molto attivi,45,65,48.47,3150.23,5,229
+C0120,2026-06-10,Sud,Consulenza,Molto attivi,37,73,69.57,5078.67,5,159
+C0121,2026-03-10,Nord-Est,Consegne,Occasionali,12,17,21.8,370.57,11,251
+C0122,2026-03-31,Sud,Consulenza,Molto attivi,30,65,53.96,3507.32,4,230
+C0123,2026-05-21,Estero,Consulenza,Occasionali,9,27,51.32,1385.66,31,179
+C0124,2026-05-02,Estero,Consegne,Occasionali,4,12,20.62,247.47,25,198
+C0125,2026-01-01,Isole,Consulenza,Occasionali,5,23,47.25,1086.68,13,319
+C0126,2026-05-07,Nord-Ovest,Consulenza,Inattivi,0,4,21.46,85.84,133,193
+C0127,2026-03-31,Isole,Abbonamenti,Molto attivi,36,78,72.59,5662.25,3,230
+C0128,2026-11-08,Centro,Abbonamenti,Recenti,1,1,32.02,32.02,3,8
+C0129,2026-05-10,Nord-Ovest,Consegne,Inattivi,1,22,34.41,756.94,82,190
+C0130,2026-10-14,Centro,Consegne,Recenti,1,1,39.13,39.13,7,33
+C0131,2026-01-31,Nord-Ovest,Consulenza,Inattivi,1,16,25.99,415.77,63,289
+C0132,2026-02-12,Nord-Ovest,Assistenza,Molto attivi,36,64,84.89,5433.23,1,277
+C0133,2026-06-24,Estero,Assistenza,Occasionali,12,22,30.82,677.98,12,145
+C0134,2026-03-10,Sud,Consulenza,Inattivi,0,3,33.31,99.93,110,251
+C0135,2026-02-12,Centro,Formazione,Occasionali,12,38,53.35,2027.27,14,277
+C0136,2026-06-29,Isole,Consulenza,Occasionali,13,19,20.6,391.46,7,140
+C0137,2026-02-07,Centro,Consulenza,Occasionali,10,15,32.66,489.94,18,282
+C0138,2026-05-15,Nord-Ovest,Formazione,Molto attivi,42,84,51.15,4296.59,0,185
+C0139,2026-11-03,Estero,Formazione,Recenti,2,2,23.64,47.28,8,13
+C0140,2026-11-04,Estero,Formazione,Recenti,5,5,47.23,236.17,3,12
+C0141,2026-07-05,Nord-Ovest,Formazione,Occasionali,12,21,57.7,1211.73,14,134
+C0142,2026-02-13,Sud,Abbonamenti,Inattivi,0,12,33.53,402.35,91,276
+C0143,2026-11-10,Sud,Consegne,Recenti,2,2,36.33,72.66,2,6
+C0144,2026-04-26,Centro,Consegne,Molto attivi,47,89,53.75,4783.85,2,204
+C0145,2026-01-24,Nord-Est,Consegne,Inattivi,1,9,21.07,189.59,14,296
+C0146,2026-04-18,Centro,Consulenza,Occasionali,13,37,58.47,2163.46,6,212
+C0147,2026-06-07,Isole,Formazione,Molto attivi,29,67,49.06,3287.27,1,162
+C0148,2026-05-13,Centro,Abbonamenti,Molto attivi,23,66,56.9,3755.65,2,187
+C0149,2026-10-21,Nord-Ovest,Consegne,Recenti,4,4,39.72,158.89,8,26
+C0150,2026-10-22,Estero,Assistenza,Recenti,3,3,24.2,72.59,7,25
+C0151,2026-02-14,Sud,Assistenza,Inattivi,1,24,40.5,972.03,22,275
+C0152,2026-02-06,Isole,Assistenza,Occasionali,11,26,26.4,686.51,6,283
+C0153,2026-01-02,Isole,Assistenza,Molto attivi,29,82,63.65,5219.2,0,318
+C0154,2026-02-06,Estero,Consegne,Inattivi,0,15,49.6,743.99,120,283
+C0155,2026-03-27,Centro,Consegne,Molto attivi,39,71,50.81,3607.83,3,234
+C0156,2026-05-13,Isole,Formazione,Occasionali,4,11,36.43,400.7,30,187
+C0157,2026-06-09,Nord-Ovest,Abbonamenti,Molto attivi,30,65,85.92,5584.58,4,160
+C0158,2026-11-08,Estero,Assistenza,Recenti,4,4,16.58,66.31,2,8
+C0159,2026-02-03,Nord-Ovest,Abbonamenti,Molto attivi,43,72,40.5,2916.32,4,286
+C0160,2026-10-23,Isole,Abbonamenti,Recenti,6,6,49.13,294.76,10,24
+C0161,2026-03-19,Sud,Abbonamenti,Molto attivi,38,91,74.05,6738.8,4,242
+C0162,2026-10-25,Nord-Ovest,Formazione,Recenti,4,4,47.17,188.69,1,22
+C0163,2026-05-28,Centro,Formazione,Occasionali,6,33,41.24,1360.98,25,172
+C0164,2026-01-21,Centro,Consegne,Molto attivi,35,80,45.4,3631.71,0,299
+C0165,2026-03-02,Nord-Ovest,Assistenza,Molto attivi,33,67,76.5,5125.22,5,259
+C0166,2026-05-12,Nord-Est,Abbonamenti,Molto attivi,36,57,42.18,2404.39,4,188
+C0167,2026-05-16,Nord-Ovest,Formazione,Molto attivi,44,75,65.49,4911.97,5,184
+C0168,2026-01-29,Sud,Formazione,Inattivi,1,11,19.97,219.72,7,291
+C0169,2026-03-22,Sud,Abbonamenti,Inattivi,1,13,32.86,427.15,38,239
+C0170,2026-07-05,Isole,Consulenza,Occasionali,7,21,30.0,630.07,27,134
+C0171,2026-03-19,Isole,Abbonamenti,Molto attivi,44,94,81.14,7626.97,2,242
+C0172,2026-11-01,Centro,Abbonamenti,Recenti,4,4,28.13,112.51,0,15
+C0173,2026-03-12,Centro,Consegne,Molto attivi,45,86,61.1,5254.52,3,249
+C0174,2026-04-05,Centro,Formazione,Inattivi,1,8,50.23,401.88,17,225
+C0175,2026-05-18,Estero,Abbonamenti,Occasionali,7,33,57.82,1907.98,18,182
+C0176,2026-04-16,Nord-Est,Consulenza,Occasionali,4,12,31.59,379.14,11,214
+C0177,2026-05-10,Nord-Est,Formazione,Inattivi,0,18,46.44,835.92,114,190
+C0178,2026-07-10,Nord-Est,Formazione,Occasionali,13,37,35.67,1319.63,5,129
+C0179,2026-04-25,Estero,Consulenza,Molto attivi,28,54,52.5,2835.03,4,205
+C0180,2026-06-19,Isole,Abbonamenti,Occasionali,5,30,40.8,1224.15,16,150
+C0181,2026-11-09,Isole,Consulenza,Recenti,1,1,47.79,47.79,0,7
+C0182,2026-10-20,Centro,Formazione,Recenti,6,6,32.29,193.73,1,27
+C0183,2026-02-19,Sud,Abbonamenti,Molto attivi,27,64,88.93,5691.39,5,270
+C0184,2026-02-21,Isole,Consulenza,Molto attivi,44,68,83.93,5707.25,4,268
+C0185,2026-01-08,Nord-Ovest,Consegne,Occasionali,9,14,44.57,623.95,15,312
+C0186,2026-05-29,Sud,Consegne,Molto attivi,30,76,58.44,4441.25,2,171
+C0187,2026-11-01,Sud,Assistenza,Recenti,5,5,43.65,218.25,4,15
+C0188,2026-02-06,Nord-Est,Formazione,Molto attivi,24,64,54.71,3501.64,3,283
+C0189,2026-06-21,Nord-Est,Assistenza,Occasionali,4,19,56.13,1066.51,24,148
+C0190,2026-04-01,Estero,Formazione,Occasionali,7,31,43.21,1339.36,35,229
+C0191,2026-05-30,Estero,Assistenza,Occasionali,12,23,22.01,506.16,9,170
+C0192,2026-01-30,Estero,Formazione,Inattivi,1,17,34.6,588.16,58,290
+C0193,2026-08-06,Nord-Ovest,Assistenza,Occasionali,5,10,29.33,293.27,21,102
+C0194,2026-04-19,Nord-Est,Assistenza,Inattivi,1,19,34.19,649.53,39,211
+C0195,2026-11-15,Nord-Est,Consegne,Recenti,1,1,19.99,19.99,1,1
+C0196,2026-04-07,Nord-Est,Consegne,Molto attivi,32,69,48.77,3365.27,3,223
+C0197,2026-03-26,Nord-Est,Formazione,Inattivi,1,8,47.65,381.22,81,235
+C0198,2026-06-08,Isole,Assistenza,Molto attivi,33,53,50.68,2685.99,3,161
+C0199,2026-03-23,Nord-Ovest,Formazione,Occasionali,12,27,59.89,1617.06,14,238
+C0200,2026-01-22,Nord-Est,Consulenza,Inattivi,0,21,48.3,1014.24,94,298
+C0201,2026-03-09,Nord-Est,Assistenza,Molto attivi,45,78,61.85,4824.24,3,252
+C0202,2026-02-05,Nord-Est,Assistenza,Inattivi,1,8,38.57,308.6,44,284
+C0203,2026-03-06,Isole,Assistenza,Inattivi,0,23,45.24,1040.44,111,255
+C0204,2026-01-20,Nord-Est,Formazione,Inattivi,0,12,27.13,325.61,106,300
+C0205,2026-10-24,Isole,Assistenza,Recenti,4,4,47.73,190.92,1,23
+C0206,2026-10-14,Centro,Consulenza,Recenti,4,4,22.99,91.96,8,33
+C0207,2026-11-14,Centro,Abbonamenti,Recenti,1,1,19.01,19.01,0,2
+C0208,2026-01-29,Estero,Consegne,Occasionali,10,23,49.82,1145.89,24,291
+C0209,2026-02-06,Isole,Formazione,Molto attivi,25,50,77.63,3881.67,1,283
+C0210,2026-04-19,Isole,Consegne,Inattivi,0,11,18.72,205.92,98,211
+C0211,2026-10-09,Nord-Ovest,Formazione,Recenti,1,1,19.66,19.66,4,38
+C0212,2026-11-08,Estero,Formazione,Recenti,2,2,47.92,95.85,3,8
+C0213,2026-04-12,Nord-Est,Consegne,Occasionali,8,16,37.66,602.62,7,218
+C0214,2026-10-30,Nord-Est,Consulenza,Recenti,4,4,31.34,125.37,1,17
+C0215,2026-06-04,Isole,Consulenza,Occasionali,9,32,40.97,1311.01,25,165
+C0216,2026-03-13,Sud,Consulenza,Occasionali,11,38,46.06,1750.42,27,248
+C0217,2026-05-04,Nord-Ovest,Assistenza,Inattivi,0,8,46.2,369.56,127,196
+C0218,2026-02-05,Sud,Consulenza,Inattivi,0,16,40.83,653.36,105,284
+C0219,2026-03-20,Nord-Est,Consegne,Molto attivi,28,47,74.63,3507.43,1,241
+C0220,2026-01-18,Centro,Consulenza,Occasionali,9,24,57.74,1385.74,17,302
+C0221,2026-03-02,Nord-Ovest,Abbonamenti,Inattivi,0,3,31.89,95.67,100,259
+C0222,2026-03-24,Sud,Formazione,Molto attivi,27,73,73.27,5348.72,2,237
+C0223,2026-02-22,Nord-Ovest,Abbonamenti,Molto attivi,40,87,52.84,4596.99,5,267
+C0224,2026-04-01,Estero,Consegne,Occasionali,5,29,20.51,594.78,8,229
+C0225,2026-05-23,Sud,Assistenza,Occasionali,4,10,32.99,329.87,32,177
+C0226,2026-06-06,Nord-Ovest,Assistenza,Occasionali,8,24,58.08,1393.97,8,163
+C0227,2026-03-23,Sud,Consegne,Inattivi,1,16,43.42,694.67,12,238
+C0228,2026-03-22,Sud,Formazione,Occasionali,6,26,36.09,938.38,14,239
+C0229,2026-06-14,Estero,Formazione,Occasionali,12,28,27.73,776.42,17,155
+C0230,2026-10-16,Estero,Formazione,Recenti,6,6,18.87,113.22,0,31
+C0231,2026-05-05,Isole,Assistenza,Occasionali,9,25,56.97,1424.36,31,195
+C0232,2026-03-17,Isole,Assistenza,Occasionali,6,11,43.84,482.25,30,244
+C0233,2026-03-24,Nord-Ovest,Consegne,Inattivi,0,20,28.75,575.02,113,237
+C0234,2026-06-17,Nord-Ovest,Consulenza,Molto attivi,45,71,81.86,5812.26,0,152
+C0235,2026-05-25,Nord-Ovest,Consegne,Molto attivi,25,51,54.64,2786.39,2,175
+C0236,2026-10-29,Sud,Formazione,Recenti,5,5,22.76,113.81,8,18
+C0237,2026-02-20,Sud,Consulenza,Inattivi,1,5,31.36,156.79,31,269
+C0238,2026-06-10,Centro,Consulenza,Occasionali,4,21,49.35,1036.27,8,159
+C0239,2026-01-23,Isole,Abbonamenti,Inattivi,1,16,38.0,608.07,31,297
+C0240,2026-02-25,Estero,Formazione,Inattivi,1,12,21.67,260.05,77,264
+C0241,2026-01-24,Estero,Formazione,Molto attivi,38,56,77.55,4342.9,1,296
+C0242,2026-10-13,Nord-Est,Consegne,Recenti,1,1,19.64,19.64,10,34
+C0243,2026-03-16,Nord-Est,Formazione,Inattivi,1,5,48.42,242.12,77,245
+C0244,2026-10-12,Nord-Ovest,Assistenza,Recenti,5,5,46.71,233.54,0,35
+C0245,2026-01-13,Nord-Est,Formazione,Inattivi,0,5,52.31,261.57,115,307
+C0246,2026-05-12,Centro,Consulenza,Occasionali,6,16,52.87,845.9,27,188
+C0247,2026-03-09,Isole,Consegne,Molto attivi,22,44,44.53,1959.45,1,252
+C0248,2026-03-13,Nord-Est,Consegne,Occasionali,5,21,36.94,775.67,34,248
+C0249,2026-02-05,Sud,Consegne,Occasionali,13,35,36.7,1284.56,11,284
+C0250,2026-03-07,Sud,Abbonamenti,Molto attivi,38,79,74.53,5887.64,5,254
+C0251,2026-03-07,Estero,Consegne,Molto attivi,37,74,72.66,5376.55,3,254
+C0252,2026-04-10,Nord-Ovest,Assistenza,Inattivi,0,16,30.53,488.55,94,220
+C0253,2026-05-31,Centro,Abbonamenti,Occasionali,6,30,26.32,789.62,17,169
+C0254,2026-01-13,Estero,Consegne,Molto attivi,45,80,61.99,4958.96,3,307
+C0255,2026-01-27,Nord-Ovest,Consulenza,Molto attivi,34,77,42.31,3258.05,0,293
+C0256,2026-03-22,Nord-Ovest,Consulenza,Occasionali,6,14,57.51,805.16,12,239
+C0257,2026-06-06,Nord-Est,Assistenza,Molto attivi,36,85,63.51,5398.23,1,163
+C0258,2026-11-07,Nord-Est,Abbonamenti,Recenti,5,5,43.92,219.6,1,9
+C0259,2026-02-03,Centro,Abbonamenti,Molto attivi,26,47,43.55,2046.64,3,286
+C0260,2026-10-24,Centro,Assistenza,Recenti,2,2,15.71,31.41,10,23
+C0261,2026-04-23,Centro,Consegne,Occasionali,13,29,36.16,1048.67,25,207
+C0262,2026-03-15,Estero,Formazione,Occasionali,5,29,23.11,670.24,29,246
+C0263,2026-05-13,Isole,Formazione,Molto attivi,32,71,73.12,5191.86,4,187
+C0264,2026-06-27,Nord-Est,Abbonamenti,Occasionali,6,26,25.48,662.38,30,142
+C0265,2026-11-03,Isole,Formazione,Recenti,4,4,38.59,154.35,10,13
+C0266,2026-03-25,Centro,Abbonamenti,Inattivi,0,5,33.79,168.95,95,236
+C0267,2026-02-22,Isole,Consulenza,Inattivi,0,12,40.32,483.9,119,267
+C0268,2026-10-09,Estero,Assistenza,Recenti,4,4,49.05,196.19,9,38
+C0269,2026-03-12,Estero,Assistenza,Inattivi,0,5,19.92,99.58,114,249
+C0270,2026-10-23,Isole,Formazione,Recenti,5,5,48.69,243.43,6,24
+C0271,2026-10-23,Estero,Assistenza,Recenti,4,4,27.7,110.81,2,24
+C0272,2026-04-14,Estero,Consulenza,Molto attivi,43,96,62.55,6004.75,4,216
+C0273,2026-04-13,Estero,Formazione,Inattivi,0,13,18.23,237.04,127,217
+C0274,2026-10-17,Estero,Consulenza,Recenti,2,2,29.58,59.16,1,30
+C0275,2026-02-12,Nord-Est,Formazione,Inattivi,1,6,40.97,245.83,60,277
+C0276,2026-10-28,Isole,Consegne,Recenti,4,4,35.43,141.72,5,19
+C0277,2026-05-23,Nord-Ovest,Consulenza,Molto attivi,25,70,40.78,2854.45,0,177
+C0278,2026-01-30,Sud,Consulenza,Occasionali,8,17,33.39,567.57,27,290
+C0279,2026-03-19,Isole,Assistenza,Molto attivi,23,48,57.38,2754.39,4,242
+C0280,2026-02-25,Sud,Assistenza,Inattivi,0,9,53.12,478.1,113,264
+C0281,2026-02-08,Nord-Ovest,Consulenza,Inattivi,0,17,20.14,342.35,134,281
+C0282,2026-11-04,Nord-Est,Consegne,Recenti,2,2,21.63,43.27,8,12
+C0283,2026-02-24,Centro,Abbonamenti,Molto attivi,32,56,46.22,2588.2,2,265
+C0284,2026-04-15,Centro,Formazione,Occasionali,10,30,41.23,1236.96,21,215
+C0285,2026-01-27,Sud,Formazione,Molto attivi,33,52,82.5,4289.84,3,293
+C0286,2026-05-14,Nord-Ovest,Consulenza,Inattivi,0,23,40.85,939.58,124,186
+C0287,2026-01-07,Sud,Consegne,Molto attivi,39,66,64.75,4273.5,0,313
+C0288,2026-11-15,Nord-Ovest,Consegne,Recenti,1,1,27.76,27.76,1,1
+C0289,2026-03-07,Nord-Ovest,Assistenza,Occasionali,7,15,43.32,649.82,13,254
+C0290,2026-10-17,Centro,Consegne,Recenti,5,5,17.52,87.58,8,30
+C0291,2026-03-01,Nord-Est,Consegne,Occasionali,13,27,53.45,1443.24,13,260
+C0292,2026-04-06,Nord-Ovest,Abbonamenti,Molto attivi,47,82,83.59,6854.46,4,224
+C0293,2026-02-28,Nord-Ovest,Consulenza,Molto attivi,47,87,70.29,6114.97,1,261
+C0294,2026-01-21,Isole,Formazione,Occasionali,7,30,33.01,990.22,26,299
+C0295,2026-04-12,Nord-Ovest,Assistenza,Occasionali,7,12,39.94,479.27,26,218
+C0296,2026-10-20,Nord-Ovest,Consulenza,Recenti,6,6,45.27,271.61,4,27
+C0297,2026-02-04,Sud,Formazione,Occasionali,6,15,48.12,721.86,24,285
+C0298,2026-11-14,Centro,Formazione,Recenti,2,2,18.13,36.26,1,2
+C0299,2026-10-20,Isole,Formazione,Recenti,5,5,48.75,243.74,9,27
+C0300,2026-04-29,Isole,Formazione,Occasionali,12,22,50.44,1109.66,11,201
+C0301,2026-11-10,Nord-Ovest,Assistenza,Recenti,2,2,44.45,88.91,0,6
+C0302,2026-04-28,Centro,Consulenza,Occasionali,10,30,33.33,999.86,17,202
+C0303,2026-03-26,Nord-Est,Consegne,Inattivi,0,11,48.78,536.57,112,235
+C0304,2026-02-15,Estero,Consulenza,Occasionali,6,19,49.08,932.46,34,274
+C0305,2026-05-15,Nord-Ovest,Abbonamenti,Molto attivi,22,41,76.3,3128.26,4,185
+C0306,2026-04-10,Nord-Est,Consulenza,Inattivi,0,6,42.21,253.26,103,220
+C0307,2026-02-01,Estero,Abbonamenti,Occasionali,6,21,40.7,854.67,21,288
+C0308,2026-03-08,Nord-Est,Formazione,Inattivi,1,4,40.97,163.89,60,253
+C0309,2026-10-29,Sud,Consulenza,Recenti,3,3,17.75,53.24,5,18
+C0310,2026-04-27,Isole,Assistenza,Molto attivi,22,74,73.93,5470.61,5,203
+C0311,2026-05-09,Centro,Assistenza,Inattivi,0,17,22.72,386.29,123,191
+C0312,2026-05-03,Nord-Ovest,Consegne,Inattivi,1,16,26.03,416.49,10,197
+C0313,2026-05-19,Nord-Est,Assistenza,Occasionali,10,21,57.38,1204.9,19,181
+C0314,2026-10-09,Nord-Ovest,Consulenza,Recenti,5,5,43.06,215.32,10,38
+C0315,2026-02-12,Estero,Consulenza,Inattivi,1,4,39.93,159.73,1,277
+C0316,2026-01-17,Estero,Consulenza,Inattivi,0,13,20.37,264.83,121,303
+C0317,2026-01-01,Isole,Formazione,Molto attivi,31,53,74.88,3968.61,1,319
+C0318,2026-02-21,Estero,Consulenza,Occasionali,9,20,35.97,719.4,34,268
+C0319,2026-05-09,Isole,Formazione,Molto attivi,46,99,46.73,4626.22,0,191
+C0320,2026-01-27,Centro,Assistenza,Inattivi,0,16,44.78,716.49,106,293
+C0321,2026-10-11,Nord-Ovest,Consegne,Recenti,1,1,37.8,37.8,10,36
+C0322,2026-01-29,Sud,Assistenza,Occasionali,9,20,24.53,490.58,34,291
+C0323,2026-03-01,Nord-Ovest,Abbonamenti,Occasionali,13,25,41.78,1044.58,34,260
+C0324,2026-04-27,Isole,Consegne,Inattivi,1,15,54.04,810.61,64,203
+C0325,2026-03-12,Centro,Consegne,Occasionali,7,19,40.51,769.7,33,249
+C0326,2026-05-23,Nord-Ovest,Assistenza,Molto attivi,24,60,45.37,2722.38,4,177
+C0327,2026-01-07,Sud,Formazione,Occasionali,12,20,36.53,730.68,35,313
+C0328,2026-02-06,Estero,Formazione,Inattivi,0,24,37.47,899.2,101,283
+C0329,2026-11-08,Nord-Ovest,Consegne,Recenti,1,1,29.6,29.6,3,8
+C0330,2026-05-06,Sud,Abbonamenti,Inattivi,1,7,42.46,297.2,30,194
+C0331,2026-11-08,Isole,Abbonamenti,Recenti,5,5,28.69,143.44,5,8
+C0332,2026-02-27,Estero,Abbonamenti,Occasionali,6,23,58.97,1356.27,17,262
+C0333,2026-02-07,Sud,Assistenza,Molto attivi,36,58,89.03,5163.47,4,282
+C0334,2026-07-27,Nord-Est,Formazione,Occasionali,13,20,47.97,959.46,28,112
+C0335,2026-06-11,Centro,Consulenza,Occasionali,4,29,56.07,1626.13,23,158
+C0336,2026-02-02,Centro,Consulenza,Occasionali,4,21,54.56,1145.76,28,287
+C0337,2026-01-16,Centro,Formazione,Occasionali,6,20,24.99,499.75,21,304
+C0338,2026-05-09,Nord-Ovest,Formazione,Molto attivi,44,69,41.42,2858.14,3,191
+C0339,2026-03-31,Nord-Est,Consulenza,Inattivi,0,15,53.75,806.27,115,230
+C0340,2026-01-29,Estero,Assistenza,Occasionali,12,24,24.28,582.62,9,291
+C0341,2026-01-18,Centro,Formazione,Molto attivi,27,77,70.73,5446.32,2,302
+C0342,2026-05-29,Estero,Consulenza,Occasionali,7,12,22.06,264.76,12,171
+C0343,2026-01-23,Nord-Est,Formazione,Occasionali,7,17,25.44,432.47,19,297
+C0344,2026-04-17,Centro,Consulenza,Molto attivi,29,72,77.26,5563.06,4,213
+C0345,2026-10-16,Centro,Abbonamenti,Recenti,5,5,20.9,104.5,8,31
+C0346,2026-03-18,Centro,Consegne,Inattivi,1,10,28.57,285.69,72,243
+C0347,2026-01-20,Isole,Abbonamenti,Molto attivi,25,58,45.37,2631.68,2,300
+C0348,2026-01-19,Centro,Assistenza,Molto attivi,22,45,69.6,3131.95,5,301
+C0349,2026-06-10,Nord-Ovest,Formazione,Occasionali,11,21,35.85,752.79,30,159
+C0350,2026-03-19,Sud,Consegne,Inattivi,0,21,24.53,515.07,122,242
+C0351,2026-02-13,Estero,Assistenza,Occasionali,7,24,42.28,1014.67,32,276
+C0352,2026-04-02,Estero,Assistenza,Molto attivi,32,55,73.1,4020.37,4,228
+C0353,2026-10-11,Estero,Consegne,Recenti,1,1,48.5,48.5,3,36
+C0354,2026-03-28,Nord-Ovest,Abbonamenti,Inattivi,0,16,35.11,561.73,118,233
+C0355,2026-02-19,Estero,Formazione,Inattivi,0,13,27.76,360.83,105,270
+C0356,2026-01-23,Estero,Assistenza,Molto attivi,22,59,75.2,4436.8,2,297
+C0357,2026-04-28,Centro,Consulenza,Molto attivi,38,83,89.32,7413.17,1,202
+C0358,2026-11-14,Nord-Ovest,Formazione,Recenti,2,2,22.34,44.69,2,2
+C0359,2026-01-03,Nord-Est,Consegne,Molto attivi,40,91,46.83,4261.26,5,317
+C0360,2026-03-28,Nord-Ovest,Consulenza,Molto attivi,26,58,63.28,3670.28,1,233
+C0361,2026-11-13,Centro,Abbonamenti,Recenti,2,2,30.27,60.54,1,3
+C0362,2026-02-06,Centro,Consulenza,Inattivi,1,14,27.86,390.01,12,283
+C0363,2026-06-02,Centro,Formazione,Molto attivi,33,63,45.1,2841.27,1,167
+C0364,2026-05-15,Nord-Est,Assistenza,Molto attivi,39,67,85.99,5761.03,0,185
+C0365,2026-10-19,Estero,Consegne,Recenti,2,2,21.3,42.6,1,28
+C0366,2026-02-09,Nord-Ovest,Abbonamenti,Inattivi,0,12,33.34,400.03,100,280
+C0367,2026-10-31,Centro,Consulenza,Recenti,1,1,34.05,34.05,3,16
+C0368,2026-11-03,Isole,Consegne,Recenti,6,6,48.55,291.32,1,13
+C0369,2026-11-05,Isole,Consulenza,Recenti,6,6,42.76,256.55,7,11
+C0370,2026-07-03,Nord-Est,Assistenza,Occasionali,11,28,20.67,578.72,6,136
+C0371,2026-07-23,Isole,Assistenza,Occasionali,7,16,27.46,439.37,22,116
+C0372,2026-01-06,Nord-Ovest,Abbonamenti,Inattivi,1,14,34.79,487.04,65,314
+C0373,2026-03-23,Nord-Ovest,Formazione,Occasionali,5,22,27.53,605.63,11,238
+C0374,2026-10-24,Centro,Abbonamenti,Recenti,3,3,15.71,47.14,1,23
+C0375,2026-05-28,Estero,Consegne,Molto attivi,32,56,62.46,3497.5,4,172
+C0376,2026-02-06,Isole,Formazione,Inattivi,1,22,48.46,1066.04,52,283
+C0377,2026-11-13,Estero,Consulenza,Recenti,1,1,44.55,44.55,2,3
+C0378,2026-02-08,Centro,Formazione,Molto attivi,23,42,54.58,2292.35,0,281
+C0379,2026-04-02,Sud,Formazione,Inattivi,0,10,22.7,227.04,99,228
+C0380,2026-02-20,Nord-Ovest,Abbonamenti,Molto attivi,38,78,47.91,3736.91,0,269
+C0381,2026-11-03,Estero,Assistenza,Recenti,4,4,49.08,196.32,11,13
+C0382,2026-02-05,Sud,Consulenza,Inattivi,1,18,35.48,638.69,56,284
+C0383,2026-01-18,Nord-Est,Consegne,Inattivi,0,24,46.21,1109.04,111,302
+C0384,2026-01-04,Sud,Consulenza,Molto attivi,36,60,65.52,3931.16,5,316
+C0385,2026-07-31,Nord-Est,Abbonamenti,Occasionali,5,13,56.59,735.62,30,108
+C0386,2026-03-23,Sud,Consegne,Molto attivi,32,56,84.66,4741.03,4,238
+C0387,2026-10-12,Sud,Assistenza,Recenti,3,3,26.19,78.56,4,35
+C0388,2026-10-24,Sud,Consegne,Recenti,6,6,23.34,140.04,2,23
+C0389,2026-06-12,Centro,Consegne,Molto attivi,37,87,49.0,4262.97,3,157
+C0390,2026-05-09,Isole,Consulenza,Molto attivi,46,68,60.91,4142.17,1,191
+C0391,2026-02-16,Isole,Formazione,Molto attivi,30,54,76.29,4119.5,2,273
+C0392,2026-10-13,Centro,Consegne,Recenti,4,4,24.94,99.76,9,34
+C0393,2026-02-06,Isole,Consegne,Molto attivi,46,79,80.32,6345.6,5,283
+C0394,2026-10-21,Nord-Est,Assistenza,Recenti,2,2,31.02,62.04,0,26
+C0395,2026-03-24,Estero,Assistenza,Inattivi,1,15,42.67,640.07,21,237
+C0396,2026-06-06,Centro,Abbonamenti,Occasionali,4,15,48.41,726.15,13,163
+C0397,2026-02-08,Centro,Consegne,Molto attivi,35,89,83.3,7413.57,2,281
+C0398,2026-04-25,Nord-Ovest,Formazione,Molto attivi,30,81,89.12,7218.64,3,205
+C0399,2026-01-04,Nord-Ovest,Consulenza,Inattivi,0,16,45.31,725.0,124,316
+C0400,2026-03-05,Sud,Abbonamenti,Occasionali,8,33,33.83,1116.5,8,256
+C0401,2026-03-08,Centro,Assistenza,Occasionali,13,37,35.58,1316.57,24,253
+C0402,2026-10-21,Nord-Ovest,Abbonamenti,Recenti,3,3,34.49,103.48,3,26
+C0403,2026-02-10,Estero,Abbonamenti,Inattivi,0,16,31.56,504.93,107,279
+C0404,2026-03-11,Centro,Formazione,Occasionali,9,24,37.71,904.94,34,250
+C0405,2026-10-13,Nord-Ovest,Consulenza,Recenti,4,4,46.44,185.75,4,34
+C0406,2026-03-06,Estero,Assistenza,Inattivi,1,15,32.89,493.29,61,255
+C0407,2026-03-06,Sud,Abbonamenti,Molto attivi,36,90,75.31,6778.23,3,255
+C0408,2026-03-03,Isole,Consegne,Inattivi,1,24,40.96,983.12,44,258
+C0409,2026-01-19,Nord-Ovest,Consulenza,Molto attivi,37,64,49.06,3139.53,0,301
+C0410,2026-10-11,Isole,Formazione,Recenti,4,4,24.37,97.48,7,36
+C0411,2026-05-31,Nord-Est,Consulenza,Molto attivi,24,64,44.25,2832.26,4,169
+C0412,2026-04-25,Nord-Est,Formazione,Inattivi,0,21,53.32,1119.77,128,205
+C0413,2026-10-11,Estero,Consegne,Recenti,2,2,32.24,64.49,5,36
+C0414,2026-05-05,Estero,Assistenza,Occasionali,11,27,26.87,725.6,35,195
+C0415,2026-06-12,Isole,Abbonamenti,Occasionali,12,26,27.12,705.03,26,157
+C0416,2026-05-29,Sud,Consegne,Molto attivi,36,55,71.6,3937.82,1,171
+C0417,2026-05-17,Centro,Formazione,Molto attivi,32,61,82.8,5051.09,5,183
+C0418,2026-10-21,Centro,Assistenza,Recenti,4,4,43.57,174.26,8,26
+C0419,2026-04-18,Centro,Formazione,Inattivi,1,18,49.59,892.6,8,212
+C0420,2026-06-07,Isole,Assistenza,Molto attivi,28,61,73.15,4461.99,0,162
+C0421,2026-02-04,Isole,Consulenza,Inattivi,1,9,20.17,181.56,77,285
+C0422,2026-11-01,Estero,Assistenza,Recenti,2,2,39.66,79.31,5,15
+C0423,2026-05-07,Nord-Est,Consulenza,Inattivi,1,18,40.14,722.56,37,193
+C0424,2026-05-29,Isole,Abbonamenti,Molto attivi,45,83,51.82,4301.34,0,171
+C0425,2026-04-17,Centro,Consegne,Occasionali,8,14,55.77,780.83,6,213
+C0426,2026-10-12,Isole,Consulenza,Recenti,5,5,33.57,167.83,8,35
+C0427,2026-11-12,Sud,Formazione,Recenti,4,4,23.06,92.24,2,4
+C0428,2026-02-28,Sud,Formazione,Molto attivi,45,73,65.95,4814.26,3,261
+C0429,2026-04-28,Sud,Abbonamenti,Inattivi,0,4,52.57,210.3,130,202
+C0430,2026-06-12,Estero,Consulenza,Molto attivi,41,67,45.3,3035.32,5,157
+C0431,2026-10-08,Nord-Ovest,Assistenza,Recenti,3,3,30.23,90.7,8,39
+C0432,2026-07-07,Centro,Assistenza,Occasionali,4,21,48.45,1017.5,28,132
+C0433,2026-10-21,Centro,Assistenza,Recenti,6,6,44.11,264.68,3,26
+C0434,2026-04-14,Sud,Assistenza,Inattivi,0,7,19.07,133.46,91,216
+C0435,2026-08-01,Estero,Formazione,Occasionali,13,26,27.99,727.7,14,107
+C0436,2026-03-23,Nord-Est,Assistenza,Inattivi,1,20,39.49,789.83,35,238
+C0437,2026-01-04,Sud,Consegne,Molto attivi,46,80,86.63,6930.52,1,316
+C0438,2026-01-31,Estero,Formazione,Molto attivi,35,55,70.09,3855.09,4,289
+C0439,2026-10-23,Sud,Consegne,Recenti,4,4,43.35,173.4,7,24
+C0440,2026-10-10,Estero,Assistenza,Recenti,6,6,29.98,179.88,5,37
+C0441,2026-02-09,Nord-Ovest,Consulenza,Molto attivi,41,63,74.86,4716.21,0,280
+C0442,2026-05-06,Nord-Ovest,Consegne,Occasionali,9,35,48.13,1684.42,20,194
+C0443,2026-01-23,Isole,Consegne,Inattivi,0,15,47.35,710.32,105,297
+C0444,2026-10-11,Sud,Consegne,Recenti,1,1,35.01,35.01,8,36
+C0445,2026-06-02,Nord-Ovest,Consulenza,Molto attivi,26,65,54.89,3567.73,4,167
+C0446,2026-05-31,Centro,Consegne,Molto attivi,25,69,48.01,3312.4,2,169
+C0447,2026-04-17,Estero,Abbonamenti,Inattivi,1,8,45.14,361.09,15,213
+C0448,2026-03-30,Centro,Abbonamenti,Occasionali,11,24,53.07,1273.57,21,231
+C0449,2026-08-03,Sud,Consulenza,Occasionali,12,28,26.61,745.2,9,105
+C0450,2026-02-19,Estero,Assistenza,Molto attivi,41,81,54.34,4401.74,0,270
+C0451,2026-01-28,Centro,Consegne,Occasionali,5,10,55.7,556.95,18,292
+C0452,2026-01-16,Nord-Est,Assistenza,Inattivi,0,16,45.3,724.87,124,304
+C0453,2026-10-19,Sud,Consulenza,Recenti,6,6,47.74,286.42,5,28
+C0454,2026-04-07,Sud,Formazione,Occasionali,12,20,29.92,598.33,16,223
+C0455,2026-11-11,Nord-Ovest,Abbonamenti,Recenti,2,2,25.87,51.74,5,5
+C0456,2026-04-18,Isole,Formazione,Molto attivi,36,55,43.13,2372.02,2,212
+C0457,2026-02-20,Sud,Abbonamenti,Occasionali,5,24,38.33,919.88,33,269
+C0458,2026-01-21,Sud,Abbonamenti,Occasionali,11,35,56.7,1984.42,33,299
+C0459,2026-01-02,Sud,Abbonamenti,Occasionali,8,19,25.72,488.75,5,318
+C0460,2026-06-10,Centro,Formazione,Molto attivi,42,69,50.86,3509.15,0,159
+C0461,2026-02-17,Isole,Consegne,Inattivi,0,24,52.67,1264.0,116,272
+C0462,2026-03-25,Centro,Consulenza,Molto attivi,40,74,78.43,5803.82,2,236
+C0463,2026-05-28,Centro,Assistenza,Molto attivi,36,90,70.41,6336.65,1,172
+C0464,2026-02-21,Nord-Est,Assistenza,Molto attivi,36,78,80.2,6255.39,3,268
+C0465,2026-03-13,Nord-Ovest,Consegne,Molto attivi,36,61,68.69,4189.87,2,248
+C0466,2026-11-14,Nord-Est,Formazione,Recenti,2,2,47.81,95.62,0,2
+C0467,2026-04-09,Nord-Ovest,Consegne,Molto attivi,46,90,76.51,6885.49,3,221
+C0468,2026-02-24,Sud,Assistenza,Molto attivi,36,80,78.21,6257.02,5,265
+C0469,2026-04-17,Centro,Consegne,Occasionali,10,30,24.89,746.71,20,213
+C0470,2026-10-20,Isole,Formazione,Recenti,2,2,17.3,34.59,11,27
+C0471,2026-07-17,Nord-Est,Formazione,Occasionali,5,18,45.02,810.44,8,122
+C0472,2026-01-30,Centro,Abbonamenti,Occasionali,10,29,57.83,1676.99,20,290
+C0473,2026-01-19,Nord-Ovest,Formazione,Occasionali,9,19,53.92,1024.41,14,301
+C0474,2026-10-22,Estero,Assistenza,Recenti,2,2,30.45,60.89,6,25
+C0475,2026-10-24,Estero,Abbonamenti,Recenti,5,5,20.31,101.54,9,23
+C0476,2026-11-11,Sud,Assistenza,Recenti,4,4,41.69,166.75,3,5
+C0477,2026-10-27,Isole,Assistenza,Recenti,3,3,20.86,62.59,2,20
+C0478,2026-04-02,Estero,Abbonamenti,Molto attivi,34,65,60.94,3960.92,3,228
+C0479,2026-05-23,Centro,Formazione,Occasionali,7,18,51.97,935.4,14,177
+C0480,2026-07-05,Estero,Formazione,Occasionali,10,29,38.73,1123.3,35,134
+C0481,2026-01-17,Nord-Est,Formazione,Occasionali,7,15,40.07,601.09,23,303
+C0482,2026-06-06,Nord-Ovest,Assistenza,Molto attivi,31,49,87.45,4284.99,1,163
+C0483,2026-07-17,Centro,Assistenza,Occasionali,12,26,58.82,1529.28,15,122
+C0484,2026-03-13,Centro,Formazione,Inattivi,1,8,47.41,379.31,75,248
+C0485,2026-04-21,Isole,Formazione,Inattivi,1,14,45.81,641.28,85,209
+C0486,2026-11-09,Nord-Est,Consegne,Recenti,1,1,34.75,34.75,4,7
+C0487,2026-02-09,Centro,Consegne,Inattivi,1,24,34.85,836.29,44,280
+C0488,2026-03-11,Centro,Formazione,Occasionali,12,36,49.94,1797.72,18,250
+C0489,2026-11-02,Centro,Consegne,Recenti,3,3,33.51,100.53,2,14
+C0490,2026-04-10,Nord-Est,Abbonamenti,Occasionali,13,24,43.93,1054.2,19,220
+C0491,2026-04-07,Estero,Consulenza,Molto attivi,33,66,73.03,4820.11,3,223
+C0492,2026-03-04,Centro,Abbonamenti,Inattivi,0,15,42.84,642.58,99,257
+C0493,2026-05-16,Nord-Ovest,Abbonamenti,Inattivi,0,3,22.71,68.14,109,184
+C0494,2026-06-03,Sud,Abbonamenti,Molto attivi,44,81,76.55,6200.71,2,166
+C0495,2026-06-11,Centro,Consegne,Molto attivi,45,68,45.58,3099.6,5,158
+C0496,2026-01-26,Nord-Est,Consulenza,Occasionali,10,31,27.45,851.01,18,294
+C0497,2026-10-28,Estero,Consegne,Recenti,6,6,25.37,152.22,0,19
+C0498,2026-04-18,Centro,Consegne,Molto attivi,23,63,53.07,3343.71,2,212
+C0499,2026-03-27,Nord-Est,Abbonamenti,Occasionali,10,23,50.81,1168.59,12,234
+C0500,2026-11-08,Isole,Consegne,Recenti,1,1,36.96,36.96,7,8
+C0501,2026-05-12,Nord-Est,Assistenza,Occasionali,7,13,25.12,326.56,29,188
+C0502,2026-04-19,Nord-Ovest,Assistenza,Inattivi,1,19,53.09,1008.76,70,211
+C0503,2026-04-20,Sud,Assistenza,Occasionali,13,33,44.58,1471.21,23,210
+C0504,2026-02-03,Estero,Abbonamenti,Molto attivi,32,64,72.22,4622.08,1,286
+C0505,2026-06-04,Sud,Consegne,Occasionali,13,27,27.15,733.15,24,165
+C0506,2026-01-10,Sud,Abbonamenti,Molto attivi,47,71,54.84,3893.54,2,310
+C0507,2026-06-25,Sud,Consulenza,Occasionali,12,37,27.86,1030.66,19,144
+C0508,2026-01-11,Estero,Consegne,Inattivi,1,5,23.81,119.07,73,309
+C0509,2026-05-30,Sud,Abbonamenti,Molto attivi,46,84,68.48,5752.37,5,170
+C0510,2026-03-24,Isole,Assistenza,Inattivi,0,12,45.86,550.29,97,237
+C0511,2026-02-21,Nord-Ovest,Formazione,Molto attivi,22,61,48.94,2985.31,4,268
+C0512,2026-01-05,Nord-Ovest,Formazione,Molto attivi,34,71,68.13,4837.12,1,315
+C0513,2026-01-25,Isole,Abbonamenti,Occasionali,6,11,41.18,452.99,12,295
+C0514,2026-04-29,Nord-Ovest,Consulenza,Inattivi,1,14,35.11,491.47,87,201
+C0515,2026-11-08,Sud,Consegne,Recenti,2,2,23.65,47.31,8,8
+C0516,2026-02-13,Estero,Consulenza,Occasionali,13,24,48.8,1171.2,12,276
+C0517,2026-03-19,Isole,Consegne,Molto attivi,47,97,68.14,6609.87,0,242
+C0518,2026-04-29,Isole,Abbonamenti,Molto attivi,38,89,41.77,3717.29,1,201
+C0519,2026-01-22,Isole,Assistenza,Inattivi,1,24,40.81,979.4,20,298
+C0520,2026-02-09,Sud,Consegne,Molto attivi,44,69,52.16,3599.36,1,280
+C0521,2026-01-04,Isole,Assistenza,Inattivi,1,8,47.29,378.31,2,316
+C0522,2026-05-14,Sud,Assistenza,Occasionali,9,34,58.79,1998.84,26,186
+C0523,2026-11-07,Isole,Abbonamenti,Recenti,6,6,33.16,198.94,6,9
+C0524,2026-03-18,Nord-Est,Formazione,Inattivi,1,19,41.36,785.77,71,243
+C0525,2026-06-17,Centro,Assistenza,Occasionali,4,20,37.06,741.19,32,152
+C0526,2026-04-08,Nord-Ovest,Abbonamenti,Molto attivi,26,54,73.28,3957.05,1,222
+C0527,2026-02-21,Centro,Formazione,Occasionali,12,27,59.97,1619.3,19,268
+C0528,2026-01-18,Estero,Abbonamenti,Molto attivi,36,72,68.2,4910.16,2,302
+C0529,2026-10-29,Centro,Consulenza,Recenti,5,5,45.59,227.96,3,18
+C0530,2026-04-17,Centro,Assistenza,Molto attivi,43,90,79.11,7120.06,3,213
+C0531,2026-10-13,Centro,Consulenza,Recenti,1,1,27.89,27.89,2,34
+C0532,2026-04-18,Sud,Consegne,Molto attivi,44,77,71.34,5492.88,2,212
+C0533,2026-04-17,Nord-Ovest,Abbonamenti,Inattivi,1,5,32.54,162.69,0,213
+C0534,2026-07-05,Estero,Formazione,Occasionali,7,25,46.15,1153.72,11,134
+C0535,2026-03-11,Centro,Consulenza,Occasionali,6,30,28.96,868.81,17,250
+C0536,2026-11-13,Isole,Abbonamenti,Recenti,3,3,23.12,69.35,3,3
+C0537,2026-02-23,Estero,Consulenza,Molto attivi,35,75,70.34,5275.5,5,266
+C0538,2026-04-03,Nord-Ovest,Consegne,Inattivi,1,17,44.3,753.17,61,227
+C0539,2026-10-28,Centro,Consegne,Recenti,5,5,40.96,204.79,3,19
+C0540,2026-10-24,Centro,Consulenza,Recenti,5,5,27.7,138.49,2,23
+C0541,2026-07-12,Nord-Ovest,Consulenza,Occasionali,11,35,57.93,2027.54,19,127
+C0542,2026-01-25,Nord-Est,Consulenza,Occasionali,8,22,57.38,1262.28,9,295
+C0543,2026-02-27,Sud,Consulenza,Inattivi,1,17,35.47,602.95,43,262
+C0544,2026-11-03,Nord-Est,Abbonamenti,Recenti,5,5,18.81,94.04,6,13
+C0545,2026-01-20,Nord-Ovest,Consulenza,Molto attivi,38,78,49.97,3897.99,0,300
+C0546,2026-01-24,Estero,Abbonamenti,Occasionali,6,13,24.16,314.07,8,296
+C0547,2026-10-22,Isole,Formazione,Recenti,1,1,23.8,23.8,10,25
+C0548,2026-04-23,Sud,Consulenza,Inattivi,1,9,20.53,184.78,17,207
+C0549,2026-03-30,Nord-Est,Assistenza,Molto attivi,42,74,79.46,5879.73,5,231
+C0550,2026-05-16,Sud,Abbonamenti,Occasionali,9,18,31.77,571.83,17,184
+C0551,2026-03-25,Nord-Ovest,Formazione,Inattivi,1,18,19.82,356.78,81,236
+C0552,2026-05-06,Isole,Consulenza,Molto attivi,38,67,60.85,4076.63,2,194
+C0553,2026-01-28,Centro,Assistenza,Occasionali,12,17,32.19,547.24,17,292
+C0554,2026-01-05,Isole,Consegne,Occasionali,11,33,43.37,1431.16,6,315
+C0555,2026-10-25,Nord-Ovest,Abbonamenti,Recenti,4,4,18.93,75.73,3,22
+C0556,2026-05-08,Estero,Formazione,Inattivi,1,25,30.37,759.17,38,192
+C0557,2026-07-09,Isole,Formazione,Occasionali,4,14,50.8,711.16,17,130
+C0558,2026-04-29,Estero,Abbonamenti,Molto attivi,43,85,64.73,5502.45,5,201
+C0559,2026-06-10,Nord-Est,Consegne,Molto attivi,36,67,60.1,4026.46,0,159
+C0560,2026-01-28,Nord-Ovest,Consegne,Occasionali,11,36,52.07,1874.54,7,292
+C0561,2026-04-17,Estero,Consulenza,Inattivi,0,8,48.53,388.24,127,213
+C0562,2026-02-20,Nord-Est,Assistenza,Molto attivi,34,88,41.81,3679.09,2,269
+C0563,2026-10-10,Centro,Assistenza,Recenti,5,5,35.07,175.35,0,37
+C0564,2026-05-08,Nord-Est,Consulenza,Inattivi,1,4,22.98,91.92,45,192
+C0565,2026-04-13,Nord-Est,Abbonamenti,Occasionali,11,32,22.69,725.96,23,217
+C0566,2026-02-06,Nord-Ovest,Assistenza,Molto attivi,47,100,77.97,7797.14,5,283
+C0567,2026-10-12,Nord-Ovest,Assistenza,Recenti,1,1,25.67,25.67,10,35
+C0568,2026-03-23,Centro,Assistenza,Occasionali,8,34,58.36,1984.28,15,238
+C0569,2026-03-26,Nord-Est,Assistenza,Occasionali,6,12,20.45,245.39,13,235
+C0570,2026-02-13,Centro,Consulenza,Occasionali,4,27,49.05,1324.48,11,276
+C0571,2026-05-20,Estero,Formazione,Molto attivi,39,83,85.83,7123.8,2,180
+C0572,2026-03-24,Estero,Assistenza,Molto attivi,28,55,81.05,4457.59,0,237
+C0573,2026-01-28,Nord-Est,Consegne,Occasionali,5,12,32.51,390.08,22,292
+C0574,2026-11-06,Isole,Abbonamenti,Recenti,1,1,29.43,29.43,4,10
+C0575,2026-01-07,Isole,Consulenza,Molto attivi,41,65,71.54,4650.33,3,313
+C0576,2026-04-04,Isole,Consulenza,Molto attivi,47,77,54.83,4222.29,1,226
+C0577,2026-10-27,Isole,Consegne,Recenti,1,1,41.52,41.52,11,20
+C0578,2026-03-01,Nord-Est,Abbonamenti,Occasionali,12,28,42.34,1185.48,14,260
+C0579,2026-04-08,Sud,Formazione,Occasionali,9,27,48.61,1312.53,19,222
+C0580,2026-06-15,Nord-Est,Consulenza,Occasionali,9,32,22.0,703.92,8,154
+C0581,2026-10-30,Centro,Consulenza,Recenti,4,4,42.62,170.48,0,17
+C0582,2026-03-25,Sud,Assistenza,Inattivi,0,11,37.67,414.37,99,236
+C0583,2026-10-08,Isole,Abbonamenti,Recenti,2,2,46.16,92.32,0,39
+C0584,2026-01-13,Sud,Formazione,Inattivi,1,11,31.94,351.36,78,307
+C0585,2026-05-03,Sud,Consulenza,Molto attivi,47,96,46.48,4462.0,1,197
+C0586,2026-05-02,Nord-Est,Consegne,Molto attivi,32,76,44.74,3400.49,2,198
+C0587,2026-01-11,Estero,Abbonamenti,Inattivi,1,10,24.74,247.37,32,309
+C0588,2026-11-15,Centro,Consegne,Recenti,1,1,41.49,41.49,1,1
+C0589,2026-01-20,Estero,Consegne,Occasionali,13,24,48.13,1155.08,24,300
+C0590,2026-01-16,Nord-Est,Abbonamenti,Inattivi,1,11,53.6,589.65,80,304
+C0591,2026-06-10,Centro,Assistenza,Molto attivi,32,55,51.01,2805.59,1,159
+C0592,2026-04-07,Sud,Assistenza,Molto attivi,25,77,83.66,6441.61,1,223
+C0593,2026-05-05,Isole,Abbonamenti,Occasionali,9,25,37.53,938.22,25,195
+C0594,2026-01-21,Centro,Assistenza,Occasionali,8,22,44.69,983.11,30,299
+C0595,2026-02-02,Nord-Est,Formazione,Occasionali,11,29,51.18,1484.11,23,287
+C0596,2026-01-09,Nord-Est,Consegne,Molto attivi,44,88,47.37,4168.38,4,311
+C0597,2026-02-13,Centro,Abbonamenti,Inattivi,0,12,26.42,316.98,134,276
+C0598,2026-03-19,Estero,Consulenza,Inattivi,0,10,22.95,229.48,134,242
+C0599,2026-01-15,Nord-Est,Abbonamenti,Inattivi,1,25,34.72,868.08,2,305
+C0600,2026-03-21,Isole,Consulenza,Molto attivi,22,40,40.67,1626.97,2,240
