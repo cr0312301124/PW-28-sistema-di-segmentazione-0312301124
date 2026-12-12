@@ -45,7 +45,10 @@ def generatore(SEED=34296, NUM_CLIENTI=600):
 
         else: #Inattivi
             richieste_ultimi_90_giorni = rng.integers(0, 2)
-            giorni_dall_ultima_richiesta = rng.integers(55,135)
+            if richieste_ultimi_90_giorni > 0:
+                giorni_dall_ultima_richiesta = rng.integers(0, 90)
+            else:
+                giorni_dall_ultima_richiesta = rng.integers(91, 135)
             richieste_precedenti_90_giorni = rng.integers(3,25)
             spesa_media_per_richiesta = rng.uniform(18,55)
             giorni_dall_iscrizione = rng.integers(180,320)
