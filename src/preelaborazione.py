@@ -82,6 +82,9 @@ def prelab():
     controllo((df["richieste_totali"] == 0) & (df["importo_totale_eur"] != 0),"Cliente senza richieste ma con importo totale positivo")
     controllo((df["richieste_totali"] == 0) & (df["importo_medio_eur"] != 0),"Cliente senza richieste ma con importo medio positivo")
 
+    controllo((df["importo_medio_eur"] * df["richieste_totali"] - df["importo_totale_eur"]).abs() > 0.51, "Importo medio × richieste non coerente con importo totale")
+
+
     if errori:
         print("\nCLIENTI CON INCONGRUENZE")
         report = pd.DataFrame([{"id_cliente": cliente,

@@ -1,0 +1,150 @@
+----------Valori di config.py----------
+SEED:  34296
+RANDOM_STATE:  2004
+NUM_CLIENTI: 600
+
+----------Esecuzione generatore_dati.py----------
+
+
+---Generazione Completata
+Clienti Generati: 600
+File salvato in: /home/cristian/Projects/PW-28-sistema-di-segmentazione-0312301124/data/clienti.csv
+
+---Controllo anomalie
+ID duplicati: 0
+Importi negativi: 0
+Richieste negative: 0
+
+----------Esecuzione preelaborazione.py----------
+
+---Analisi generale dataset
+numero righe e colonne (600, 11)
+<class 'pandas.DataFrame'>
+RangeIndex: 600 entries, 0 to 599
+Data columns (total 11 columns):
+ #   Column                        Non-Null Count  Dtype  
+---  ------                        --------------  -----  
+ 0   id                            600 non-null    str    
+ 1   data_iscrizione               600 non-null    str    
+ 2   zona                          600 non-null    str    
+ 3   servizio_preferito            600 non-null    str    
+ 4   profilo simulato              600 non-null    str    
+ 5   richieste_ultimi_90_giorni    600 non-null    int64  
+ 6   richieste_totali              600 non-null    int64  
+ 7   importo_medio_eur             600 non-null    float64
+ 8   importo_totale_eur            600 non-null    float64
+ 9   giorni_dall_ultima_richiesta  600 non-null    int64  
+ 10  giorni_dall_iscrizione        600 non-null    int64  
+dtypes: float64(2), int64(4), str(5)
+memory usage: 75.7 KB
+       richieste_ultimi_90_giorni  richieste_totali  importo_medio_eur  importo_totale_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+count                  600.000000        600.000000         600.000000          600.000000                    600.000000              600.000000
+mean                    13.310000         31.735000          44.472833         1727.139533                     27.603333              191.793333
+std                     14.889596         27.854525          16.996414         1956.336895                     37.042627               96.375573
+min                      0.000000          1.000000          15.090000           15.740000                      0.000000                1.000000
+25%                      1.000000         11.000000          31.792500          327.580000                      3.000000              145.000000
+50%                      7.000000         22.000000          42.855000          839.650000                     10.000000              214.000000
+75%                     24.250000         56.500000          52.960000         3197.437500                     32.250000              269.250000
+max                     47.000000         99.000000          89.500000         8076.850000                    134.000000              319.000000
+---Controllo qualità dati
+ID duplicati: 0
+Righe duplicate: 0
+---Distribuzione Clienti
+servizio_preferito
+Consulenza     141
+Abbonamenti    117
+Formazione     114
+Consegne       114
+Assistenza     114
+Name: count, dtype: int64
+zona
+Estero        115
+Isole         105
+Nord-Est       99
+Sud            95
+Centro         94
+Nord-Ovest     92
+Name: count, dtype: int64
+datetime64[us]
+----Controllo incongruenze----
+Nessuna incongruenza rilevata
+   richieste_ultimi_90_giorni  importo_medio_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+0                           4              41.74                            10                      20
+1                           5              27.49                            10                      18
+2                          44              72.46                             5                     269
+3                          13              37.37                            25                     312
+4                          26              50.43                             0                     178
+(600, 4)
+   richieste_ultimi_90_giorni  importo_medio_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+0                   -0.625791          -0.160923                     -0.475615               -1.784028
+1                   -0.558573          -1.000035                     -0.475615               -1.804797
+2                    2.062891           1.648025                     -0.610707                0.801770
+3                   -0.020837          -0.418251                     -0.070338                1.248314
+4                    0.852984           0.350788                     -0.745799               -0.143240
+(600, 4)
+       richieste_ultimi_90_giorni  importo_medio_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+count                6.000000e+02       6.000000e+02                  6.000000e+02            6.000000e+02
+mean                -7.401487e-17      -4.736952e-17                  4.662937e-17            1.065814e-16
+std                  1.000834e+00       1.000834e+00                  1.000834e+00            1.000834e+00
+min                 -8.946586e-01      -1.730209e+00                 -7.457993e-01           -1.981337e+00
+25%                 -8.274416e-01      -7.466818e-01                 -6.647439e-01           -4.859362e-01
+50%                 -4.241394e-01      -9.526617e-02                 -4.756148e-01            2.306103e-01
+75%                  7.353543e-01       4.997671e-01                  1.255457e-01            8.043666e-01
+max                  2.264542e+00       2.651426e+00                  2.874673e+00            1.321007e+00
+dati normalizzati salvati in data
+prelaborazione eseguita
+
+----------Esecuzione raggruppamento.py----------
+
+2004
+(600, 4)
+cluster: 2 - Inerzia: 1422.535230
+cluster: 3 - Inerzia: 864.850949
+cluster: 4 - Inerzia: 559.667579
+cluster: 5 - Inerzia: 469.538332
+cluster: 6 - Inerzia: 402.173919
+cluster: 7 - Inerzia: 359.577534
+cluster: 8 - Inerzia: 331.125819
+
+----------Gomito Generato----------
+cluster: 3 - Inerzia: 864.850949 - SIlhouette: 0.428865
+cluster migliore: 3
+cluster: 4 - Inerzia: 559.667579 - SIlhouette: 0.448929
+cluster migliore: 4
+cluster: 5 - Inerzia: 469.538332 - SIlhouette: 0.418257
+cluster migliore: 4
+
+----------Silohuette Completata----------
+cluster
+0    165
+1    202
+2    131
+3    102
+Name: count, dtype: int64
+         richieste_ultimi_90_giorni  richieste_totali  importo_medio_eur  importo_totale_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+cluster                                                                                                                                           
+0                             35.78             72.79              63.64             4617.29                          2.49                  240.99
+1                              7.52             23.35              41.22              960.95                         23.42                  222.79
+2                              4.10              6.53              31.29              202.26                          7.18                   35.43
+3                              0.25             14.30              36.85              527.68                        102.75                  251.65
+cluster                             0       1       2       3
+richieste_ultimi_90_giorni      35.78    7.52    4.10    0.25
+richieste_totali                72.79   23.35    6.53   14.30
+importo_medio_eur               63.64   41.22   31.29   36.85
+importo_totale_eur            4617.29  960.95  202.26  527.68
+giorni_dall_ultima_richiesta     2.49   23.42    7.18  102.75
+giorni_dall_iscrizione         240.99  222.79   35.43  251.65
+servizi:
+ servizio_preferito  Abbonamenti  Assistenza  Consegne  Consulenza  Formazione
+cluster                                                                      
+0                         23.03       15.15     19.39       25.45       16.97
+1                         15.35       24.75     18.32       23.27       18.32
+2                         22.14       12.98     19.85       22.90       22.14
+3                         18.63       21.57     18.63       21.57       19.61
+zone:
+ zona     Centro  Estero  Isole  Nord-Est  Nord-Ovest    Sud
+cluster                                                    
+0         12.12   21.82  18.79     15.15       13.33  18.79
+1         12.87   18.32  16.34     18.81       15.84  17.82
+2         19.08   17.56  19.85     14.50       16.79  12.21
+3         22.55   18.63  14.71     16.67       15.69  11.76
