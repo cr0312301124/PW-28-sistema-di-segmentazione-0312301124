@@ -23,7 +23,7 @@ def prelab():
     print(df["zona"].value_counts()) #statistiche zone
 
     #pulizia di base
-    df["data_iscrizione"] = pd.to_datetime(df["data_iscrizione"]) #conversione delle date da stringhe a date riconosciute da pandas
+    df["data_iscrizione"] = pd.to_datetime(df["data_iscrizione"], errors="coerce") #conversione delle date da stringhe a date riconosciute da pandas
     print(df["data_iscrizione"].dtype)
 
     #Controllo incongruenze approfondito

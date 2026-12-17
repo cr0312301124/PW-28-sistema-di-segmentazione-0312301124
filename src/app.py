@@ -31,17 +31,26 @@ def nuovo_cliente(scaler, modello):
         invia = st.form_submit_button("Assegna")
 
     if invia:
-        dati = pd.DataFrame([[richieste, importo, ultima, iscrizione]],
-            columns=[
-            "richieste_ultimi_90_giorni",
-            "importo_medio_eur",
-            "giorni_dall_ultima_richiesta",
-            "giorni_dall_iscrizione"
-            ]
-        )
+        incoerenze = []
+        if ultima > iscrizione: incoerenze.append("I giorni dall'ultima richiesta non possono essere superiori ai giorni dall'iscrizione")
+        if richieste > 0 and ultima > 90: incoerenze.append("Sono presenti richieste negli ultimi 90 giorni, ma i giorni dall'ultima richiesta sono maggiori di 90")
+        if richieste == 0 and ultima <= 90: incoerenze.append("Le richieste negli ultimi 90 giorni sono zero, ma i giorni dall'ultima richiesta sono minori di 90")
+        if importo == 0: incoerenze.append("L'importo medio non può essere zero")
+        if incoerenze:
+            for inc in incoerenze:
+                st.error(inc)
+        else:
+            dati = pd.DataFrame([[richieste, importo, ultima, iscrizione]],
+                columns=[
+                "richieste_ultimi_90_giorni",
+                "importo_medio_eur",
+                "giorni_dall_ultima_richiesta",
+                "giorni_dall_iscrizione"
+                ]
+            )
 
-        cluster = modello.predict(scaler.transform(dati))[0]
-        st.success(f"Cliente appartente al cluster {cluster}")
+            cluster = modello.predict(scaler.transform(dati))[0]
+            st.success(f"Cliente appartente al cluster {cluster}")
 
 def filtri_clienti(df):
 
