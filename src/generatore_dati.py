@@ -26,14 +26,14 @@ def generatore(SEED=34296, NUM_CLIENTI=600):
             richieste_ultimi_90_giorni = rng.integers(22,48)
             giorni_dall_ultima_richiesta = rng.integers(0,6)
             richieste_precedenti_90_giorni = rng.integers(18,55)
-            spesa_media_per_richiesta = rng.uniform(40,90)
+            spesa_media_per_richiesta = rng.uniform(40,91)
             giorni_dall_iscrizione = rng.integers(150,320)
 
         elif stato == "Recenti":
             giorni_dall_iscrizione = rng.integers(1,40)
             richieste_ultimi_90_giorni = rng.integers(1, min(7, giorni_dall_iscrizione + 1))
             richieste_precedenti_90_giorni = 0
-            spesa_media_per_richiesta = rng.uniform(15,50)
+            spesa_media_per_richiesta = rng.uniform(15,51)
             giorni_dall_ultima_richiesta = rng.integers(0, min(12, giorni_dall_iscrizione + 1))
 
         elif stato == "Occasionali":
@@ -46,11 +46,11 @@ def generatore(SEED=34296, NUM_CLIENTI=600):
         else: #Inattivi
             richieste_ultimi_90_giorni = rng.integers(0, 2)
             if richieste_ultimi_90_giorni > 0:
-                giorni_dall_ultima_richiesta = rng.integers(31, 91)
+                giorni_dall_ultima_richiesta = rng.integers(55, 91)
             else:
                 giorni_dall_ultima_richiesta = rng.integers(91, 135)
             richieste_precedenti_90_giorni = rng.integers(3,25)
-            spesa_media_per_richiesta = rng.uniform(18,55)
+            spesa_media_per_richiesta = rng.uniform(18,56)
             giorni_dall_iscrizione = rng.integers(180,320)
 
         data_iscrizione = (
