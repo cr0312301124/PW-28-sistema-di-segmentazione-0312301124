@@ -120,6 +120,8 @@ def prelab():
     print(x_normalizzato.head())
     print(x_normalizzato.shape)
     print(x_normalizzato.describe())
+    print("Media:", x_normalizzato.mean())
+    print("Deviazione standard:", x_normalizzato.std(ddof=0))
 
     #Esportazione dati normalizzati
     x_normalizzato.to_csv(clienti_normalizzaticsv, index=False)

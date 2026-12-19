@@ -54,7 +54,7 @@ def silhouette(RANDOM_STATE=2004,df=pd.read_csv(clienti_normalizzaticsv)):
         print(f"cluster: {g} - Inerzia: {modello.inertia_:2f} - Silhouette: {punteggio:4f}")
 
         cluster_migliore = max(risultati, key=risultati.get)
-        print("Cluster migliore statisticamente:", cluster_migliore)
+        print("Configurazione con silhouette più elevata:", cluster_migliore)
 
     return df, cluster_migliore
 
