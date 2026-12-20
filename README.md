@@ -44,10 +44,10 @@ streamlit run src/app.py
 NUM_CLIENTI = 600
 SEED = 34296
 RANDOM_STATE = 2004
-DATA_DI_RIFERIMENTO = pd.Timestamp("2026-11-16")
 ```
-Le variabili SEED e RANDOM_STATE garantiscono la riproducibilità dei risultati a ogni esecuzione. Per generare un nuovo dataset sintetico è necessario modificare il valore di SEED, mentre la modifica di RANDOM_STATE consente di variare l'inizializzazione dell'algoritmo K-Means, potenzialmente ottenendo risultati di raggruppamento differenti.
+La variabile NUM_CLIENTI indica quanti clienti verranno generati, nella dimostrazione è impostato a 600
 
+Le variabili SEED e RANDOM_STATE garantiscono la riproducibilità dei risultati a ogni esecuzione. Per generare un nuovo dataset sintetico è necessario modificare il valore di SEED, mentre la modifica di RANDOM_STATE consente di variare l'inizializzazione dell'algoritmo K-Means.
 ## Struttura del progetto
 
 ```
