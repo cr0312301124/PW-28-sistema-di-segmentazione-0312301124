@@ -37,17 +37,15 @@ Data columns (total 11 columns):
  10  giorni_dall_iscrizione        600 non-null    int64  
 dtypes: float64(2), int64(4), str(5)
 memory usage: 75.7 KB
-       richieste_ultimi_90_giorni  ...  giorni_dall_iscrizione
-count                  600.000000  ...              600.000000
-mean                    13.310000  ...              191.793333
-std                     14.889596  ...               96.375573
-min                      0.000000  ...                1.000000
-25%                      1.000000  ...              145.000000
-50%                      7.000000  ...              214.000000
-75%                     24.250000  ...              269.250000
-max                     47.000000  ...              319.000000
-
-[8 rows x 6 columns]
+       richieste_ultimi_90_giorni  richieste_totali  importo_medio_eur  importo_totale_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+count                  600.000000        600.000000         600.000000          600.000000                    600.000000              600.000000
+mean                    13.310000         31.735000          44.811433         1738.593400                     28.940000              191.793333
+std                     14.889596         27.854525          17.166117         1972.808804                     38.092319               96.375573
+min                      0.000000          1.000000          15.090000           15.760000                      0.000000                1.000000
+25%                      1.000000         11.000000          32.197500          331.812500                      3.000000              145.000000
+50%                      7.000000         22.000000          43.135000          843.770000                     10.000000              214.000000
+75%                     24.250000         56.500000          53.280000         3204.502500                     33.000000              269.250000
+max                     47.000000         99.000000          90.490000         8161.590000                    134.000000              319.000000
 ---Controllo qualità dati
 ID duplicati: 0
 Righe duplicate: 0
@@ -70,35 +68,29 @@ Name: count, dtype: int64
 datetime64[us]
 ----Controllo incongruenze----
 Nessuna incongruenza rilevata
-   richieste_ultimi_90_giorni  ...  giorni_dall_iscrizione
-0                           4  ...                      20
-1                           5  ...                      18
-2                          44  ...                     269
-3                          13  ...                     312
-4                          26  ...                     178
-
-[5 rows x 4 columns]
+   richieste_ultimi_90_giorni  importo_medio_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+0                           4              42.51                            10                      20
+1                           5              27.84                            10                      18
+2                          44              73.11                             5                     269
+3                          13              37.37                            25                     312
+4                          26              50.64                             0                     178
 (600, 4)
-   richieste_ultimi_90_giorni  ...  giorni_dall_iscrizione
-0                   -0.625791  ...               -1.784028
-1                   -0.558573  ...               -1.804797
-2                    2.062891  ...                0.801770
-3                   -0.020837  ...                1.248314
-4                    0.852984  ...               -0.143240
-
-[5 rows x 4 columns]
+   richieste_ultimi_90_giorni  importo_medio_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+0                   -0.625791          -0.134180                     -0.497628               -1.784028
+1                   -0.558573          -0.989484                     -0.497628               -1.804797
+2                    2.062891           1.649888                     -0.628998                0.801770
+3                   -0.020837          -0.433857                     -0.103519                1.248314
+4                    0.852984           0.339822                     -0.760367               -0.143240
 (600, 4)
-       richieste_ultimi_90_giorni  ...  giorni_dall_iscrizione
-count                6.000000e+02  ...            6.000000e+02
-mean                -7.401487e-17  ...            1.065814e-16
-std                  1.000834e+00  ...            1.000834e+00
-min                 -8.946586e-01  ...           -1.981337e+00
-25%                 -8.274416e-01  ...           -4.859362e-01
-50%                 -4.241394e-01  ...            2.306103e-01
-75%                  7.353543e-01  ...            8.043666e-01
-max                  2.264542e+00  ...            1.321007e+00
-
-[8 rows x 4 columns]
+       richieste_ultimi_90_giorni  importo_medio_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+count                6.000000e+02       6.000000e+02                  6.000000e+02            6.000000e+02
+mean                -7.401487e-17      -1.184238e-17                 -4.514907e-17            1.065814e-16
+std                  1.000834e+00       1.000834e+00                  1.000834e+00            1.000834e+00
+min                 -8.946586e-01      -1.732846e+00                 -7.603671e-01           -1.981337e+00
+25%                 -8.274416e-01      -7.354289e-01                 -6.815454e-01           -4.859362e-01
+50%                 -4.241394e-01      -9.774092e-02                 -4.976280e-01            2.306103e-01
+75%                  7.353543e-01       4.937420e-01                  1.066721e-01            8.043666e-01
+max                  2.264542e+00       2.663193e+00                  2.760338e+00            1.321007e+00
 Media: richieste_ultimi_90_giorni     -7.401487e-17
 importo_medio_eur              -1.184238e-17
 giorni_dall_ultima_richiesta   -4.514907e-17
@@ -156,14 +148,12 @@ cluster
 2    137
 3    160
 Name: count, dtype: int64
-         richieste_ultimi_90_giorni  ...  giorni_dall_iscrizione
-cluster                              ...                        
-0                              9.36  ...                  219.49
-1                              4.10  ...                   35.43
-2                              0.45  ...                  248.60
-3                             36.11  ...                  241.41
-
-[4 rows x 6 columns]
+         richieste_ultimi_90_giorni  richieste_totali  importo_medio_eur  importo_totale_eur  giorni_dall_ultima_richiesta  giorni_dall_iscrizione
+cluster                                                                                                                                           
+0                              9.36             26.09              41.98             1094.67                         18.26                  219.49
+1                              4.10              6.53              31.69              203.61                          7.18                   35.43
+2                              0.45             14.59              37.76              549.63                         94.01                  248.60
+3                             36.11             73.12              64.64             4705.62                          2.52                  241.41
 cluster                             0       1       2        3
 richieste_ultimi_90_giorni       9.36    4.10    0.45    36.11
 richieste_totali                26.09    6.53   14.59    73.12
