@@ -28,7 +28,7 @@ def gomito(RANDOM_STATE=2004):
     #grafico
     plt.figure(figsize=(8,5))
     plt.plot(valori_g, inerzie, marker="o")
-    plt.xlabel("metodo del gomito")
+    plt.xlabel("Numero di cluster (k)")
     plt.ylabel("Inerzia")
     plt.xticks(list(valori_g))
     plt.grid(True)
