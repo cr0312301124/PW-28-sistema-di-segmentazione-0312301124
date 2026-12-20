@@ -72,12 +72,6 @@ def prelab():
     #Cliente senza richieste totali ma con richieste recenti
     controllo((df["richieste_totali"] == 0) & (df["richieste_ultimi_90_giorni"] != 0),"Cliente senza richieste totali ma con richieste recenti")
 
-    #Richieste ultimi 90 giorni superiori alle richieste totali
-    controllo(df["richieste_ultimi_90_giorni"] > df["richieste_totali"],"Richieste ultimi 90 giorni superiori alle richieste totali")
-
-    #Cliente senza richieste totali ma con richieste recenti
-    controllo((df["richieste_totali"] == 0) & (df["richieste_ultimi_90_giorni"] != 0),"Cliente senza richieste totali ma con richieste recenti")
-
     #Cliente senza richieste ma con importo totale/medio positivo
     controllo((df["richieste_totali"] == 0) & (df["importo_totale_eur"] != 0),"Cliente senza richieste ma con importo totale positivo")
     controllo((df["richieste_totali"] == 0) & (df["importo_medio_eur"] != 0),"Cliente senza richieste ma con importo medio positivo")
