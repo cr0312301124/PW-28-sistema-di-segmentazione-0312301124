@@ -47,7 +47,7 @@ RANDOM_STATE = 2004
 ```
 La variabile NUM_CLIENTI indica quanti clienti verranno generati, nella dimostrazione è impostato a 600
 
-Le variabili SEED e RANDOM_STATE garantiscono la riproducibilità dei risultati a ogni esecuzione. Per generare un nuovo dataset sintetico è necessario modificare il valore di SEED, mentre la modifica di RANDOM_STATE consente di variare l'inizializzazione dell'algoritmo K-Means.
+Le variabili SEED e RANDOM_STATE garantiscono la riproducibilità dei risultati a ogni esecuzione e i loro valori sono impostati rispettivamente a 34296 e 2004. Qualora si volesse generare un nuovo dataset di clienti, sarebbe necessario modificare il valore di SEED, mentre la modifica di RANDOM_STATE consentirebbe di ottenere una diversa inizializzazione dell'algoritmo K-Means.
 ## Struttura del progetto
 
 ```
