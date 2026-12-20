@@ -44,10 +44,13 @@ streamlit run src/app.py
 NUM_CLIENTI = 600
 SEED = 34296
 RANDOM_STATE = 2004
+DATA_DI_RIFERIMENTO = pd.Timestamp("2026-11-16")
 ```
 La variabile NUM_CLIENTI indica quanti clienti verranno generati, nella dimostrazione è impostato a 600
 
 Le variabili SEED e RANDOM_STATE garantiscono la riproducibilità dei risultati a ogni esecuzione e i loro valori sono impostati rispettivamente a 34296 e 2004. Qualora si volesse generare un nuovo dataset di clienti, sarebbe necessario modificare il valore di SEED, mentre la modifica di RANDOM_STATE consentirebbe di ottenere una diversa inizializzazione dell'algoritmo K-Means.
+
+La variabile DATA_DI_RIFERIMENTO, rappresenta la base temporale utilizzata per la generazione delle date di iscrizione dei clienti e per la definizione dei limiti del calendario della dashboard. Nella dimostrazione è impostata al 16 novembre 2026, 
 ## Struttura del progetto
 
 ```
