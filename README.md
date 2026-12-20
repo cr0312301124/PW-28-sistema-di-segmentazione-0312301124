@@ -38,6 +38,7 @@ pip install numpy pandas scikit-learn matplotlib seaborn streamlit altair joblib
 
 # Esegui l'intera pipeline (generazione → clustering)
 python src/main.py
+#Durante l’esecuzione vengono generati i dataset, il grafico del metodo del gomito, i modelli salvati e il report di esecuzione, consultabile nella cartella logs.
 
 # Avvia la dashboard
 streamlit run src/app.py
@@ -59,6 +60,8 @@ La variabile `NUM_CLIENTI` indica quanti clienti verranno generati. Nella dimost
 Le variabili `SEED` e `RANDOM_STATE` consentono di riprodurre i risultati a parità di configurazione e sono impostate rispettivamente a 34296 e 2004. Qualora si volesse generare un nuovo dataset di clienti, sarebbe possibile modificare il valore di `SEED`, mentre la modifica di `RANDOM_STATE` consentirebbe di ottenere una diversa inizializzazione dell'algoritmo K-Means.
 
 La variabile `DATA_DI_RIFERIMENTO` rappresenta la base temporale utilizzata per la generazione delle date di iscrizione dei clienti. Nella dimostrazione è impostata al 16 novembre 2026.
+
+Per riprodurre i risultati presentati nell’elaborato, è necessario mantenere i valori originali delle costanti presenti nel file `config.py`
 
 ## Struttura del progetto
 
