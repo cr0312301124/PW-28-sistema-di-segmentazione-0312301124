@@ -106,7 +106,13 @@ def a(df):
     profili = df.groupby("cluster")[colonne].mean()
     profili.insert(0,"numero_clienti", numero_clienti)
 
-    st.dataframe(profili.round(2), use_container_width=True)
+    st.dataframe(
+        profili.round(2),
+        use_container_width=True,
+        column_config={
+            "importo_totale_eur": "Importo_totale_medio_eur"
+        }
+    )
 
     st.header("Grafico a dispersione")
 
