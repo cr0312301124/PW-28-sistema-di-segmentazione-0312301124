@@ -20,7 +20,7 @@ git clone https://github.com/cr0312301124/PW-28-sistema-di-segmentazione-0312301
 # Entra nella cartella del progetto
 cd PW-28-sistema-di-segmentazione-0312301124
 
-# Crea un ambiente virtuale (non obbligatorio)
+# Crea un ambiente virtuale (NON OBBLIGATORIO)
 python -m venv .venv
 
 # Attiva l'ambiente virtuale
