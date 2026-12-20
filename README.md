@@ -50,7 +50,7 @@ La variabile NUM_CLIENTI indica quanti clienti verranno generati, nella dimostra
 
 Le variabili SEED e RANDOM_STATE garantiscono la riproducibilità dei risultati a ogni esecuzione e i loro valori sono impostati rispettivamente a 34296 e 2004. Qualora si volesse generare un nuovo dataset di clienti, sarebbe necessario modificare il valore di SEED, mentre la modifica di RANDOM_STATE consentirebbe di ottenere una diversa inizializzazione dell'algoritmo K-Means.
 
-La variabile DATA_DI_RIFERIMENTO, rappresenta la base temporale utilizzata per la generazione delle date di iscrizione dei clienti. Nella dimostrazione è impostata al 16 novembre 2026.
+La variabile DATA_DI_RIFERIMENTO rappresenta la base temporale utilizzata per la generazione delle date di iscrizione dei clienti. Nella dimostrazione è impostata al 16 novembre 2026.
 ## Struttura del progetto
 
 ```
