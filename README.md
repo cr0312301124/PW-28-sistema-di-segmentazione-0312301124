@@ -11,12 +11,15 @@ https://pw-28-sistema-di-segmentazione-0312301124.streamlit.app/
 ## Esecuzione in locale
 
 ```bash
-# Scarica il progetto
+# Scarica il progetto tramite git o browser
+git clone https://github.com/cr0312301124/PW-28-sistema-di-segmentazione-0312301124
+
+# Entra nella cartella del progetto
 cd PW-28-sistema-di-segmentazione-0312301124
 
 # Crea ambiente virtuale (non obbligatorio)
 python -m venv .venv
-source venv/bin/activate          # Linux/Mac
+source .venv/bin/activate          # Linux/Mac
 # oppure
 venv\Scripts\activate             # Windows
 
@@ -43,8 +46,7 @@ SEED = 34296
 RANDOM_STATE = 2004
 DATA_DI_RIFERIMENTO = pd.Timestamp("2026-11-16")
 ```
-SEED e RANDOM_STATE permettono di generare all'esecuzione gli stessi dati, se si vuole generare nuovi dati randomici, è necessario modificare almeno una delle due variabii
-
+Le variabili SEED e RANDOM_STATE garantiscono la riproducibilità dei risultati a ogni esecuzione. Per generare un nuovo dataset sintetico è necessario modificare il valore di SEED, mentre la modifica di RANDOM_STATE consente di variare l'inizializzazione dell'algoritmo K-Means, potenzialmente ottenendo risultati di raggruppamento differenti.
 
 ## Struttura del progetto
 
