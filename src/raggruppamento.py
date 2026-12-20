@@ -37,8 +37,9 @@ def gomito(RANDOM_STATE=2004):
     plt.show
     return df
 
-def silhouette(RANDOM_STATE=2004,df=pd.read_csv(clienti_normalizzaticsv)):
-    #silhoouette
+def silhouette(RANDOM_STATE=2004, df=None):
+    if df is None:
+        df = pd.read_csv(clienti_normalizzaticsv)    #silhoouette
     valori_cluster = [3, 4, 5]
     risultati = {}
     for g in valori_cluster:
@@ -58,8 +59,9 @@ def silhouette(RANDOM_STATE=2004,df=pd.read_csv(clienti_normalizzaticsv)):
 
     return df, cluster_migliore
 
-def elab_finale(RANDOM_STATE=2004,df=pd.read_csv(clienti_normalizzaticsv),nclust = 0):
-#Cluster nclust è migliore (SEED:34296 | Random_state: 2004)
+def elab_finale(RANDOM_STATE=2004, df=None, nclust=0):
+    if df is None:
+        df = pd.read_csv(clienti_normalizzaticsv)#Cluster nclust è migliore (SEED:34296 | Random_state: 2004)
     df_originale = pd.read_csv(clienticsv)
     cluster_c = KMeans(
         n_clusters=nclust,
