@@ -7,7 +7,7 @@ import altair as alt
 import streamlit as st
 from contextlib import redirect_stdout
 from datetime import datetime
-from config import clusteredcsv,kmeanspkl,scalerpkl,gomitopng,cartella_logs
+from config import clusteredcsv,kmeanspkl,scalerpkl,gomitopng,cartella_logs,DATA_DI_RIFERIMENTO
 from generatore_dati import generatore
 from preelaborazione import prelab
 from raggruppamento import gomito,silhouette,elab_finale
@@ -22,6 +22,18 @@ st.set_page_config(
 
 
 def nuovo_cliente(scaler, modello):
+    with st.expander("Regole per l'inserimento"):
+        st.markdown("""
+        Per garantire la coerenza dei dati inseriti:
+
+        - I giorni trascorsi dall'ultima richiesta non possono
+        superare i giorni trascorsi dall'iscrizione.
+        - Se sono presenti richieste negli ultimi 90 giorni,
+        l'ultima richiesta deve risalire al massimo a 90 giorni fa.
+        - Se non sono presenti richieste negli ultimi 90 giorni,
+        l'ultima richiesta deve risalire ad almeno 91 giorni fa.
+        - L'importo medio per richiesta deve essere maggiore di zero.
+        """)
 
     with st.form("nuovo_cliente"):
         richieste = st.number_input("Richieste ultimi 90 giorni", min_value=0)
@@ -34,7 +46,7 @@ def nuovo_cliente(scaler, modello):
         incoerenze = []
         if ultima > iscrizione: incoerenze.append("I giorni dall'ultima richiesta non possono essere superiori ai giorni dall'iscrizione")
         if richieste > 0 and ultima > 90: incoerenze.append("Sono presenti richieste negli ultimi 90 giorni, ma i giorni dall'ultima richiesta sono maggiori di 90")
-        if richieste == 0 and ultima <= 90: incoerenze.append("Le richieste negli ultimi 90 giorni sono zero, ma i giorni dall'ultima richiesta sono minori di 90")
+        if richieste == 0 and ultima <= 90: incoerenze.append("Le richieste negli ultimi 90 giorni sono zero, ma i giorni dall'ultima richiesta sono minori o uguali di 90")
         if importo == 0: incoerenze.append("L'importo medio non può essere zero")
         if incoerenze:
             for inc in incoerenze:
@@ -63,10 +75,10 @@ def filtri_clienti(df):
     with col2:
         servizio = st.selectbox("Servizio preferito", ["Tutti"] + sorted(df["servizio_preferito"].unique()))
     with col3:
-        periodo = st.date_input("Periodo di iscrizione", (
-            df["data_iscrizione"].min().date(),
-            df["data_iscrizione"].max().date()
-        ))
+        data_min = (DATA_DI_RIFERIMENTO - pd.Timedelta(days=319)).date()
+        data_max = (DATA_DI_RIFERIMENTO - pd.Timedelta(days=1)).date()
+
+        periodo = st.date_input("Periodo di iscrizione",value=(data_min, data_max),min_value=data_min,max_value=data_max)
 
     if zona != "Tutte":
         df = df[df["zona"] == zona]
