@@ -38,7 +38,8 @@ pip install numpy pandas scikit-learn matplotlib seaborn streamlit altair joblib
 
 # Esegui l'intera pipeline (generazione → clustering)
 python src/main.py
-#Durante l’esecuzione vengono generati i dataset, il grafico del metodo del gomito, i modelli salvati e il report di esecuzione, consultabile nella cartella logs.
+#Durante l’esecuzione vengono generati i dataset, il grafico del metodo del gomito, 
+#i modelli salvati e il report di esecuzione, consultabile nella cartella logs.
 
 # Avvia la dashboard
 streamlit run src/app.py
