@@ -14,7 +14,7 @@ https://pw-28-sistema-di-segmentazione-0312301124.streamlit.app/
 Il progetto è stato sviluppato e testato utilizzando Python 3.14.10. È consigliato utilizzare la stessa versione per riprodurre i risultati presentati.
 
 ```bash
-# Scarica il progetto tramite Git
+# Scarica il progetto tramite Git oppure dal browser (Code > Download ZIP)
 git clone https://github.com/cr0312301124/PW-28-sistema-di-segmentazione-0312301124
 
 # Entra nella cartella del progetto
