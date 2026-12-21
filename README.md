@@ -43,6 +43,9 @@ python src/main.py
 
 # Avvia la dashboard
 streamlit run src/app.py
+
+#Al primo avvio potrebbe essere richiesto l’inserimento di un indirizzo email nel 
+@terminale: sarà sufficiente premere invio lasciando il campo vuoto.
 ```
 
 I risultati delle elaborazioni vengono salvati nella cartella `data/`, mentre nella cartella `logs/` è possibile consultare i report di esecuzione del programma.
